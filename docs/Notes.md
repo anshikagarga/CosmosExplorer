@@ -1,851 +1,1423 @@
-Ab tumhara Cosmos Explorer aur bhi interesting hone wala hai! 🚀
+Ab main samajh gayi ki tum kis level ki detailing chahti ho. Tumhe normal roadmap nahi chahiye jisme likha ho *Home Page banao, Explore Page banao, Solar System banao.*
 
-Main ismein ek dedicated **3D AI Space Guide Robot** add karunga, jo sirf decoration ke liye nahi hoga. Woh project ka interactive character hoga—users se baat karega, unhe universe explore karwayega, concepts samjhayega aur Cosmos Explorer ke features ke baare mein information dega.
+Tumhe ek **Complete Product Design Blueprint + UI/UX Specification + Technical Development Roadmap** chahiye.
 
-Aur sabse important: robot banane se pehle hum uski required technologies seekhenge, unki independent practice karenge, phir actual project mein implement karenge.
+For example, Home Page ke liye tumhe coding shuru karne se pehle ye sab pata hona chahiye:
 
-# **Cosmos Explorer — Updated Complete Learning & Development Roadmap**
+- Screen par sabse pehle kya dikhega?
+- Background mein kaunsi galaxy ya planet image hogi?
+- Main heading kya hogi?
+- Heading left side hogi ya center?
+- Subtitle mein exact message kya hoga?
+- Primary aur secondary buttons kya karenge?
+- Right side par 3D Earth hoga ya astronaut?
+- Navbar mein kaunse options honge?
+- Scroll karne par next section kya aayega?
+- Har section ka background, image, content aur layout kya hoga?
+- Mobile par design kaise change hoga?
+- Kaunsa component banana hai?
+- Kaunsa concept pehle seekhna hai?
+- Feature complete kab maana jayega?
 
-[2XL | AI robot](https://images.openai.com/static-rsc-4/PEPyDdDvoezvLIv1UehStgyTwYCSjNuBaw-3u9WaYmeiFF4pd--r2IDXcQ8SxauKEcINvIBkRkUkckxYe2WaRHOM6kFVfVdPPH96vvsDqWHE4E6-ED98XhHB6Dd2CL_e2hm8ENPIGHfPRCd5gkX0corkOA1q7zwLWnBQygzLJ6w?purpose=inline)
+**Yahi level of detail hum Cosmos Explorer ke har page, har section aur har feature ke liye rakhenge.**
 
-[Maro Character in The AuraVerse | World Anvil](https://images.openai.com/static-rsc-4/dyv1wXlri9JqAnKoRrDsmar3BGfAB8_Ukm16pChCp_nKwYpSYfkq93uQ93Bgcf2iGmmTVgDeZWrrmw0vuUVauxr-053ECCxYV478TW6XLBzXh2idlWNz4hdMG309aJsD9W6LnmcbJINNaaRPSOr-Z5tZa1VnfhEl8DW2GPn35hU?purpose=inline)
+Main ek aur important decision le rahi hoon: hum design ko random inspiration ke basis par nahi banayenge. Har page ka ek fixed design specification hoga. Baad mein tum apne creative decisions se usmein improvements kar sakti ho.
 
-[Услуги Claude / FunPay](https://images.openai.com/static-rsc-4/OOUf5KRGibjYh73kVZcBrh2-W395MePxTRoEXfl1gcQiCjrrpil9LkpJAsVdmhlgqJhMyzW0KWktyVz2FRPHmTTQbX6gaFeEUkFV4gnF1tpuxqUTD1hYwBNop8DZZsUYkzefpM-co2ATCyLyNAQE7yiIeyUBvfOz-fxzGya_3Mo?purpose=inline)
+# **COSMOS EXPLORER**
 
-16
+## **Complete Product Blueprint & Self-Development Master Plan**
 
-# **Meet your Space Guide Robot**
+[3840x2160 Blue Bright Space Art 4K ,HD 4k Wallpapers,Images,Backgrounds,Photos and Pictures](https://images.openai.com/static-rsc-4/DUW7EZJ2SEHbRhbZxMTAZpAdbwrrBtQ64rSsv2YRMyL1_a494xLB5ppkAEyYrUtC5JPFYXyOKejLznJJqaGHkJPtSgCvl521DvnpLxTQpvmpX22JIZXlbMp37Cp2XNouV3u6nI-6Ju7SpKZVO5AOk_ZvU1HDWTec7viYMOSYs5s?purpose=inline)
 
-**A virtual companion that explains the universe and guides users through Cosmos Explorer.**
+[Синяя Земля на фоне звезд - 4К обои (3840x2160)](https://images.openai.com/static-rsc-4/1G_WdxyASrNBXvlUGhlkFXCOqmnYiTB4YesT-MbVL559mBto4nZ_MKv9U5Bv53g73ptq3BtFWuYOmoAjxXH9s6fUhLdL0YGFfFK2y53yqhePj3KMLq-fN-D7ufDTEo1fLJZcswGYxTixCIgRvEMfYdXpgLCuKSFi5Ti2gijOyj0?purpose=inline)
 
-## **1. Robot exactly kya karega?**
+[Teabot.ai | AI News, Prompts, Artists, & Chatbot Tips](https://images.openai.com/static-rsc-4/Kgk57Os3nWIgBizXlLVW1H8zZ1ZZPp49iOCsgtMKZ8Uv0VIjGMBRBr5RdZErdk1fvpRRcsuPqKJfestQaB_Ze-DmYhkO2wrLrW4psl3YSi_QbGsD3x2279_3gwWDrBNN0-Gw7_sAXxRA0fkwq15d3UQ07xmh9QaNw9OVXWWGI0k?purpose=inline)
 
-Meri recommendation hai ki robot ko project ka ek proper module banayein: **Cosmos AI Space Guide**.
+[Image of Saturn-rings – NASA Solar System Exploration](https://images.openai.com/static-rsc-4/6rHXW88PqbT_Vm8ypISPwzbV_oFu56fg12KSI41rs3VlgpqoyWXN5tUsrgWTCr2MuPCKzOA8V6rbnRpmu_rY5t0TmFeJJTjPWEZzLs6x0Q9tU5aHnolNk654dgjmLcR94NNJ6RcHllR3HX6WkrBrsLn0fpz9-YobLrWLrKOnNo8?purpose=inline)
 
-[From Fiction to Reality: The Emergence of Empathic Robots | by SensEI | Geek Culture | Medium](https://images.openai.com/static-rsc-4/yMG07UnmgdL4nMXZEQDTTHHIgROqYPIKtxDeOVSgnp7vWytnQeT-f6R2V6RH81kEjBGbFjrd5tUSuBKaaR_ZlTGbv7ltW-zzqKscX7-xYmNswpwKPLbvUFW6Xd3Z6M4nnGS-SpFfLvPspm7r3MjQSWZ22wioN691ax5o17nebJo?purpose=inline)
+9
 
-**Cosmos AI Space Guide**
+**Product identity**
 
-Planned feature
+*Explore the Universe. Understand Beyond.*
 
-3D character + AI knowledge assistant + interactive guide
+**Product type:** Immersive scientific space exploration platform.
 
-Users ko project aur universe dono explore karne mein help karega.
+**Design direction:** Premium Cinematic Deep Space.
 
-**Robot ki responsibilities**
+**Primary experience:** Explore + Learn.
 
-1. **Project Guide:** Cosmos Explorer kya hai, kyun banaya gaya hai aur kaise use karna hai.
-2. **Feature Explainer:** Solar System, Deep Space, Space Missions, AI Lab aur other modules explain karna.
-3. **Benefits & Limitations:** Project ke benefits, limitations, current capabilities aur future possibilities honestly batana.
-4. **Astronomy Tutor:** Planets, stars, galaxies, black holes aur space science ke concepts samjhana.
-5. **Navigation Assistant:** User ko correct page ya feature tak guide karna.
-6. **Interactive Q&A:** User ke questions ka answer dena aur follow-up questions handle karna.
-7. **Voice Interaction:** User ki baat sunna aur voice mein reply dena (advanced version).
-8. **3D Expressions:** Talking, blinking, thinking, greeting, explaining aur celebrating animations.
+**Future experience:** Experiment + AI-guided discovery.
 
-### **Robot ka example interaction**
+**Development principle:** Self-developed, AI-assisted learning only.
 
-[From Fiction to Reality: The Emergence of Empathic Robots | by SensEI | Geek Culture | Medium](https://images.openai.com/static-rsc-4/0jVKKTupUddeX8w-gnQQhA9vWTB4hL1N4ibI7MeKZZMnxa_ID9kiBBNiEwp1lbKrP2fHEeiWfWgY9bhHmJQxUN9wWpq86VKjuyhEycmhzgq3wNFIyqV0ovAt6jkz4wGhH1I49vtNIV8t_U7K2tKburNmqFzek474anOOmntwMp4?purpose=inline)
+## **PART 1 – Complete website map**
 
-**Robot**
+Sabse pehle website ke saare pages aur unke purpose define karte hain.
 
-Hi! Welcome to Cosmos Explorer. Main tumhara Space Guide hoon. Kya tum Solar System explore karna chahoge?
+| Page              | Main purpose                        | Priority                           |
+| ----------------- | ----------------------------------- | ---------------------------------- |
+| Home              | Introduce the universe and platform | MVP                                |
+| Explore           | Discover celestial objects          | MVP                                |
+| Solar System      | Interactive 3D solar system         | MVP                                |
+| Deep Space        | Explore galaxies and nebulae        | MVP                                |
+| Missions          | Explore space missions              | MVP                                |
+| Learn             | Astronomy education                 | MVP                                |
+| Object Details    | Detailed scientific information     | MVP                                |
+| Sign In           | User authentication                 | MVP                                |
+| Sign Up           | Account creation                    | MVP                                |
+| Profile           | User information                    | MVP                                |
+| Saved Discoveries | Save objects                        | MVP                                |
+| Learning Progress | Track progress                      | MVP                                |
+| COSMO             | AI astronomy companion              | MVP basic UI; AI integration later |
+| Data Lab          | Scientific analysis                 | Future                             |
+| Simulations       | Interactive experiments             | Future                             |
+| Settings          | Account preferences                 | Supporting                         |
 
-**User**
+Iske alawa global components honge jo multiple pages par use honge:
 
-Cosmos Explorer ka purpose kya hai?
+- Navbar.
+- Search Overlay.
+- COSMO Modal.
+- User Menu.
+- Footer.
+- Loading indicators.
+- Error messages.
+- Toast notifications.
+- Confirmation dialogs.
 
-[From Fiction to Reality: The Emergence of Empathic Robots | by SensEI | Geek Culture | Medium](https://images.openai.com/static-rsc-4/0jVKKTupUddeX8w-gnQQhA9vWTB4hL1N4ibI7MeKZZMnxa_ID9kiBBNiEwp1lbKrP2fHEeiWfWgY9bhHmJQxUN9wWpq86VKjuyhEycmhzgq3wNFIyqV0ovAt6jkz4wGhH1I49vtNIV8t_U7K2tKburNmqFzek474anOOmntwMp4?purpose=inline)
+# **PART 2 – Global design system**
 
-**Robot**
+Har page design karne se pehle ye visual rules fix karenge.
 
-Cosmos Explorer ka purpose universe ko accessible aur interactive banana hai. Yahan tum planets explore kar sakte ho, scientific concepts samajh sakte ho aur real astronomical data discover kar sakte ho.
+## **2.1 Color palette**
 
-[From Fiction to Reality: The Emergence of Empathic Robots | by SensEI | Geek Culture | Medium](https://images.openai.com/static-rsc-4/0jVKKTupUddeX8w-gnQQhA9vWTB4hL1N4ibI7MeKZZMnxa_ID9kiBBNiEwp1lbKrP2fHEeiWfWgY9bhHmJQxUN9wWpq86VKjuyhEycmhzgq3wNFIyqV0ovAt6jkz4wGhH1I49vtNIV8t_U7K2tKburNmqFzek474anOOmntwMp4?purpose=inline)
+**Primary backgrounds**
 
-**Robot**
+Deep Space#050816
 
-Ek limitation bhi hai: 3D visualization hamesha actual astronomical scale ko represent nahi karegi. Kuch distances aur sizes ko screen par understandable banane ke liye adjust karna padega.
+Night Navy#0B1026
 
-Illustrative conversation — actual robot response system hum baad mein develop karenge.
+Cosmic Navy#111A35
 
-Robot ko project ke benefits aur drawbacks ke saath limitations bhi batani hongi. Woh kabhi bhi imaginary features ko already implemented nahi batayega.
+Panel#182442
 
-# **2. Complete learning strategy**
+**Text colors**
 
-Hum poore project mein ek hi rule follow karenge:
+Primary#F4F7FF
 
-# **LEARN → PRACTICE → MINI PROJECT → IMPLEMENT**
+Secondary#A8B4D0
 
-## **01**
+Muted#7584A5
 
-**Learn**
+**Accent colors**
 
-Concepts aur technology samjho.
+Cosmic Purple
 
-## **02**
+Nebula Blue
 
-**Practice**
+Stellar Gold
 
-Small exercises independently karo.
+Coral Pink
 
-## **03**
+## **2.2 Typography**
 
-**Mini Project**
+| Element           | Font          | Suggested size |
+| ----------------- | ------------- | -------------- |
+| Hero heading      | Space Grotesk | 64–76 px       |
+| Section heading   | Space Grotesk | 36–44 px       |
+| Card heading      | Space Grotesk | 20–24 px       |
+| Body text         | Inter         | 16–18 px       |
+| Small description | Inter         | 14 px          |
+| Technical labels  | IBM Plex Mono | 12–13 px       |
 
-Project se alag ek working prototype banao.
+These are initial desktop design tokens. Mobile sizes will be defined separately.
 
-## **04**
+## **2.3 Visual asset policy**
 
-**Implement**
+Hum har image ko category ke hisaab se select karenge.
 
-Cosmos Explorer mein feature develop karo.
+| Asset               | Preferred treatment                              |
+| ------------------- | ------------------------------------------------ |
+| Planets             | Realistic 3D render                              |
+| Galaxies            | Scientific space imagery                         |
+| Nebulae             | High-resolution astronomy imagery                |
+| Missions            | Actual spacecraft and mission imagery            |
+| COSMO               | Original Blender 3D model                        |
+| Background          | Subtle cosmic gradients and star fields          |
+| Icons               | Lucide React                                     |
+| Scientific diagrams | Original or appropriately licensed illustrations |
 
-Har implementation ke baad testing, optimization, documentation aur review mandatory honge.
+NASA imagery bhi use kar sakte hain, lekin har asset ki individual usage rights, attribution aur source verify karenge. Har image ko sirf beautiful hone ke liye nahi, information communicate karne ke liye use karna hai.
 
-# **3. Complete technology learning roadmap**
+# **PART 3 – Complete page-by-page UI/UX blueprint**
 
-Is roadmap mein robot ko bhi dedicated learning track diya gaya hai. Koi bhi advanced feature tab tak project mein nahi aayega jab tak uski required practice complete na ho.
+Ab sabse important part: har page ka exact layout, content, image placement aur interactions.
 
-## **Stage 0 — Product planning and design**
+# **PAGE 01 – HOME PAGE**
 
-Foundation
+MVP – High Priority
 
-Pehle product ka scope aur design finalize karna hai.
+[3D Earth designs, themes, templates and downloadable graphic elements on Dribbble](https://images.openai.com/static-rsc-4/bPEzbCGKKp1jgb1EtLBzuAllKMwm-U9xkeM_9ekJ37wmlpBBz0DtbHz0Uz7rcgT4S2zUtNEiHaj5-ktuGOt9ff0yxoAkk3snN6RVz_6s4NKvafD-8pPOPEWuXt_7EULcEXb4_P-nXGJOjp80CUYYvOdTtDKeFR3BuxDSWFheDs4?purpose=inline)
 
-| Phase | What to complete    |
-| ----- | ------------------- |
-| 0.1   | Product Vision      |
-| 0.2   | Problem Statement   |
-| 0.3   | Goals & Objectives  |
-| 0.4   | User Personas       |
-| 0.5   | Competitor Research |
-| 0.6   | Product Scope       |
-| 0.7   | MVP Prioritization  |
-| 0.8   | PRD                 |
+[dribbble.com](https://dribbble.com/tags/3d-earth?utm_source=chatgpt.com)
 
-Tumne Stage 0 complete kar liya hai. Ab next planning stage mein robot ko bhi approved scope mein include karenge.
+**Page objective:** User ko first 5 seconds mein samajh aa jaana chahiye ki Cosmos Explorer kya hai aur woh yahan kya explore kar sakta hai.
 
-## **Stage 1 — Web Development Foundation**
+## **Section 1.1 – Navigation Bar**
 
-[Galactic – Space Education Landing Page by BlackDevs on Dribbble](https://images.openai.com/static-rsc-4/g4GMdwNs3u-mBw2xISRqUN7IxyUohYz0Nk1mHCM3vCTqwIt2gWgCLa6HrKXUjNy9FBdHyTCOdmutAmefHiukMp5e7Lf0AXhnyYXnja1mzZY31-qUg6ScE3_PmFJAOaGhf_u0gnpwmlGfkbREnnwFi9FWG6d1IvGw-lZ98ou-HgE?purpose=inline)
+[Magna AI | Building The Enterprise AI Economy](https://images.openai.com/static-rsc-4/OC_Y6CIZX9pe459eSBHPDLQRA8i86IItPk-Y3RY83Pr0Wj9k9IvAp7H1tS9jTiYwsAIxhsZaI_knzRklTKwQoMcvCE4UDdoClx-OqsLZS235PnP1FzZP7wJOE6nBQxQlm-TqRN4WUC0-x9u4deofua3sq_nzOQk1Yl8I1kHgGjc?purpose=inline)
 
-[dribbble.com](https://dribbble.com/shots/26637986-Galactic-Space-Education-Landing-Page?utm_source=chatgpt.com)
+[magnaai.com](https://magnaai.com/?utm_source=chatgpt.com)
 
-**Learn first**
+**Layout – Desktop**
 
-- HTML5 and semantic elements
-- CSS fundamentals
-- Flexbox and Grid
-- Responsive design
-- JavaScript ES6+
-- DOM manipulation
-- Events
-- Async JavaScript
-- Fetch API
-- Git and GitHub
+## **✦ COSMOS**
 
-**Independent practice**
+Home
 
-1. Space landing page.
-2. Planet cards.
-3. Search and filter interface.
-4. Interactive navigation.
-5. Responsive information page.
+Explore
 
-**Then implement in Cosmos Explorer**
+Solar System
 
-- Responsive website structure.
-- Navbar and footer.
-- Landing page layout.
-- Basic UI components.
+Deep Space
 
-## **Stage 2 — React Development**
+Missions
 
-**Learn first**
+Learn
 
-- JSX and components.
-- Props and state.
-- Events and conditional rendering.
-- Hooks.
-- Context API.
-- React Router.
-- API integration.
-- Reusable components.
-- Component architecture.
-- Performance basics.
+**Placement**
 
-**Practice**
+- Logo: left.
+- Navigation links: center.
+- Search, COSMO, User: right.
+- Background: transparent dark navy with subtle blur on scroll.
+- Position: sticky top.
 
-1. Planet listing application.
-2. Planet detail application.
-3. Search and filtering application.
-4. Multi-page React application.
+**Functionality**
 
-**Then implement**
+- Home logo returns to `/`.
+- Explore opens `/explore`.
+- Solar System opens `/solar-system`.
+- Deep Space opens `/deep-space`.
+- Missions opens `/missions`.
+- Learn opens `/learn`.
+- Search opens Search Overlay.
+- Sparkles opens COSMO Modal.
+- User opens User Menu.
 
-- Main application.
-- Universe Explorer pages.
-- Planet detail pages.
-- Search functionality.
-- Navigation and reusable components.
+**Responsive:** Desktop horizontal navigation; mobile compact logo, search and menu trigger with an accessible navigation drawer.
 
-## **Stage 3 — UI/UX and Visual Design**
+**Development tasks:** Existing 3.1–3.3 retain karenge. 3.4, 3.5 aur 3.6 abhi pending hain.
 
-[Dashboard Design – Sci-Fi Space Exploration Interface by dem1slop on Dribbble](https://images.openai.com/static-rsc-4/9baPP_reUCFQBaVkT72mgCepr6rVp_ebK0EWohC7qgWyLGutfRiMWhTtwie1LZZ7A2fS_ifh2xmUax6JnmULpZNYvD0tPMP70qxgCS_01I9M64ljR8-v7VSCq_H4XL2JgG52ixobeALJlz3TqAo6wiPASN1OyTyQe7fYxDQz8E4?purpose=inline)
+## **Section 1.2 – Hero Section**
 
-[Space Learning Mobile App UI by Yeasin Arafat on Dribbble](https://images.openai.com/static-rsc-4/YXs-0bPN39DoAw7l2PfU-fhGA9tgL0CiSRoUAelmLfYRbvNfGH6Bfs83ND5xuJfVSeP3-N91voqyvHKvhcO3Fe3HyZ8pQJc16J8Sh4dgccK4Z-wG8e29zgNx_I1JvyPYsp8o5Q40l1XYje5e-f8oOzTsXoRW0meFBJeRcpFAL28?purpose=inline)
+[Space earth background Images - Free Download on Magnific (formerly Freepik)](https://images.openai.com/static-rsc-4/lkop77iVYtLuo-cXp74Rjz1PwKSOIVNbhu7t2SU5ZalW3aksiDEHDpQP-57387Nzk2oUcjNMxE8gLdw0jStEiitDqGA6NKEV8Ma0VUiD8FV4H8ICoMrX5npEcjyzxGi1VGGWsccTDQ2p5uDdiqoRVm5Pv4FJjhnpHSSAnuWqTs4?purpose=inline)
 
-[Artemis II Mission Explorer: Follow Orion Around the Moon in 3D – Astrography](https://images.openai.com/static-rsc-4/zDY0RXFGcMi22xgVnnf3nQKjyRF8PhK2Y6icT-wq5IWQ7RwUhc1yFNo3oKuOirWYOFxsUCgZP_PhrLAZMjx5aUs_uMLjz7Yh9CUWdhfdVvb1j4z4s1olue1iXIFGwSdYh-B_qlKg0pWbbBTt3W004BTSheMkNmNFl-bQAPbyEc0?purpose=inline)
+[magnific.com](https://www.magnific.com/free-photos-vectors/space-earth-background?utm_source=chatgpt.com)
 
-18
+Most important visual section
 
-**Learn first**
+**Layout:** Two-column hero.
 
-- Figma fundamentals.
-- Wireframing.
-- Visual hierarchy.
-- Typography.
-- Color theory.
-- Design systems.
-- Responsive UI.
-- Accessibility.
-- Interaction design.
-- Micro-interactions.
+DISCOVER THE COSMOS
 
-**Practice**
+# **Explore the Universe. Understand Beyond.**
 
-- Design a landing page.
-- Design a planet detail page.
-- Design a robot conversation panel.
-- Design a dashboard.
-- Create reusable UI components.
+Journey through planets, galaxies and the mysteries of deep space.
 
-**Then implement**
+**Explore Universe →**
 
-- Cosmos Explorer design system.
-- Main page layouts.
-- Robot interaction panel.
-- Consistent responsive UI.
+Discover Solar System
 
-## **Stage 4 — Three.js and 3D Graphics**
+[planets and galaxy cosmos physical cosmology science fiction wallpaper](https://images.openai.com/static-rsc-4/w9ESg0gLX2PXM7fSazhHgQYSH7DvPdgWE7Bmcr6tBEwLpLlVdp5AnIlVQn_JklU3FduHre88kJhiGMdPcrSD53Zn8QN-Ou6AWIbA3_m19Y8WqNZKrG_M8Fu3A7WnLnaDR7FavkbsFIntacbhDVJmtLVYxu7PiSII6bZUFkkm27UCx40rfVeRnFYSfbR4j5lD?purpose=inline)
 
-Core specialization
+**Exact content specification**
 
-[86K Photorealistic Earth - 3D Model by Galva858](https://images.openai.com/static-rsc-4/pEcSVl1-z_CE9NqHBLNfarFG8iyVgwa53HucmcAUy61Q0hBAXddxiM6Fti7MH7wjLIOohMH3IlDuds95Dn3jRLLzmX83RWc2dbmY049Y4uC3aHOb0OlE5ZcD6TjD2zzRI1Lg-tBiOSzhAGNwathKFZbaaXPMbDdzwqqeCWj7OpM?purpose=inline)
+| Element         | Content                                                            |
+| --------------- | ------------------------------------------------------------------ |
+| Eyebrow         | DISCOVER THE COSMOS                                                |
+| Main heading    | Explore the Universe. Understand Beyond.                           |
+| Description     | Journey through planets, galaxies and the mysteries of deep space. |
+| Primary CTA     | Explore Universe                                                   |
+| Secondary CTA   | Discover Solar System                                              |
+| Right visual    | Large realistic Earth                                              |
+| Background      | Deep navy with subtle purple-blue nebula                           |
+| Text alignment  | Left                                                               |
+| Image alignment | Right                                                              |
 
-[Daily Shani Predictions, January 22, 2026: Saturn-Moon Transition Urges You To Guard Your Mental Peace - The Times of India](https://images.openai.com/static-rsc-4/FcnqAcsarGhNZcYW_q1nx0NE00WIwFOdoWGQRJvU6gkDiMxd0Bqo3MUfhh2FWl9QN3iSCxtDef55CyjMx9UzLE2XKVlYi3v-pv3_6oJNyHfNNdy5o9mMonoDOumoWcoA4fesIpAs7LVdoySap_Dnt3DYZXqbz6ibkwIA2BMFWks?purpose=inline)
+**Interaction**
 
-[Astronomical Portraits Photos  Free Stock Photo - Public Domain Pictures](https://images.openai.com/static-rsc-4/6DEhuA69TXEC7vB-ycWm75R5wg_8f1uxiqL1ATEaN6ovLZJPa1lCX24NICrMVaSnPI7KbG4VZCrQi7NbWQyY2ohMBpHl_slM4OfAJ_x7kkoOQ_1ncHCTINx7atJEIdmXJZT_a0c4RiTBFC3BkAsrh_0HcWJ96SbDhhewC9R9aQw?purpose=inline)
+- Explore Universe → `/explore`.
+- Discover Solar System → `/solar-system`.
+- Hero planet can have subtle rotation/parallax later.
+- Buttons have hover, focus and active states.
 
-10
+**Learning prerequisites:** Flexbox, CSS Grid, positioning, responsive images, typography, gradients, transitions.
 
-Yeh track tumhare realistic space experience ke liye sabse important hai.
+## **Section 1.3 – Explore the Universe**
 
-**4A. 3D mathematics**
+[Infinite Scroll in React: Complete Guide for Dynamic Loading](https://images.openai.com/static-rsc-4/DTKD-OB-hqfWTgvJo9MjYtKF6ebEaeb7xyGoOrrWsQGu3NPvPwtnF9qvh1vx5qkHQg8V6y5Tjq9l9JFyQzYI02NME_HMY8tuDqvWpEHM9JFuyiyfaNn10NqvSeTOejfa1CCd9mHBOFopPJL5JAl4jGEbCvkWOceFiX87-fNE4MM?purpose=inline)
 
-- X, Y, Z coordinate system.
-- Vectors.
-- Angles.
-- Rotation and translation.
-- Scaling.
-- Matrices basics.
-- Camera perspective.
+[tropicolx.hashnode.dev](https://tropicolx.hashnode.dev/infinite-scrolling-in-react-a-practical-guide?utm_source=chatgpt.com)
 
-**4B. Three.js fundamentals**
+**Heading:** Your Universe to Discover
 
-- Scene.
-- Camera.
-- Renderer.
-- Geometry.
-- Mesh.
-- Materials.
-- Lighting.
-- Animation loop.
-- OrbitControls.
-- Raycasting.
+**Subtitle:** Explore the incredible objects and structures that make up our universe.
 
-**4C. Realistic rendering**
+**Layout:** Three cards in one desktop row.
 
-- Texture mapping.
-- Diffuse and normal maps.
-- Roughness and metalness.
-- PBR materials.
-- Environment maps.
-- Shadows.
-- Atmospheric glow.
-- Particles.
-- Fog.
-- Bloom and post-processing.
-- Tone mapping and color management.
+[NASA 54 жылдан кейін алғаш рет Жердің толық көрінісін жариялады - Krispmedia](https://images.openai.com/static-rsc-4/KugUxrtB1DvtKO2BAqiKtwU3klYvJ_oO54fC2NIGTl6xTbn_YomFiEdOg6d178dRW9Tfia1_qjIGo7husW4BNPOxSNO5NyVit8KQyRcxOJPa3EnDfzFUCTUHsEJjngKsdnErzegMyts6J13-FwMdXFIFp7mMVL5aEGqXDhYJ2LU?purpose=inline)
 
-**4D. Advanced graphics**
+**Planets**
 
-- GLSL shader basics.
-- Vertex shaders.
-- Fragment shaders.
-- Custom planet shaders.
-- Noise and procedural textures.
-- Advanced visual effects.
+Discover worlds, atmospheres and planetary systems.
 
-**Independent practice**
+[Helping astronomers see what can’t be seen | GaiaUnlimited Project | Results in Brief | H2020 | CORDIS | European Commission](https://images.openai.com/static-rsc-4/8Q-vyYNxVd-D-3x8bgKWG6igUNP5nGHsMXNosoO95d2Fc5kQAbAdxIBVnKdfE-XCj7xxfSIlwkn8mW71NU4ROwJekN_etTPiX3b8UmCqJJPE0NR6T_aOAC2G4h8ib5e3WeCj9FZJMjJNPrUUhcqExaCnuzqo4S0iXE_IOCAisIU?purpose=inline)
 
-| Practice project   | Skill                  |
-| ------------------ | ---------------------- |
-| Rotating cube      | Basic 3D               |
-| Lit sphere         | Materials and lighting |
-| Textured Earth     | Texture mapping        |
-| Earth with clouds  | Multiple layers        |
-| Saturn and rings   | Geometry and materials |
-| Animated galaxy    | Particles              |
-| Interactive planet | Raycasting and camera  |
+**Galaxies**
 
-**Then implement**
+Explore massive structures across the universe.
 
-- 3D space background.
-- Realistic planet viewer.
-- Solar System.
-- Interactive planet navigation.
-- Immersive deep space scenes.
+[James Webb Space Telescope celebrates 3 years of science with dazzling 'toe beans' image of Cat's Paw Nebula | Space](https://images.openai.com/static-rsc-4/qlF8cdaibIqx-CZ3qnjG3ciKtvGGFQSJIDppzHNb28llgzU8RBMGv6MKtAXlgwNaJ9rr4GxCf20v4-Ykaxwy1-6IuUosFPppXrBCMYJNkgwm46OFpprnJJkukaQmKRvyK5LgkIMfe8gAYOXbrczR8fdkuQsdAvU2DmobLfpCUCY?purpose=inline)
 
-## **Stage 5 — Blender and 3D Asset Creation**
+**Nebulae**
 
-[Humanoid Robot - Finished Projects - Blender Artists Community](https://images.openai.com/static-rsc-4/bWa0jcT6qBvNJsruPilq_gZFIrT_glI55YUKu2u4xq_O0Xu7w9iDfwJCIatc4b7sZLRbD5k8qEQoD-jGlk6ITNHlSPdALcH8q9qj7EMV8oTTx8sgZMY4W84xC_XpYWrpLxKXWsWDt_VeTaF0UQWaOaCBYMbCoV5bR4W9SXBFLd4?purpose=inline)
+Explore the cosmic clouds where stars form.
 
-[Saturn 8k - Finished Projects - Blender Artists Community](https://images.openai.com/static-rsc-4/ZmXemP2i6PVbSCk-7RTBZiyGrUIj37azKFD_OenWDDR-cp2ax0e9y-gPd0HHIRUsC0HbcwR023cJ2mvEBSXWLt9trwO3bDKG1zdMKWFRO7hwwmn1aMmUr9Lw7Y3ljwvNa4LFd5YODkyVFsW0QDziiv_AWhYAHYipLsoqyfPiwFg?purpose=inline)
+Each card:
 
-[Modular Sci Fi Space Station Blender - Superhive (formerly Blender Market)](https://images.openai.com/static-rsc-4/LjhdXzS-nypRv69BJ4sgRb4iIn54ly0yW1jc8GhiiGXUtUyRh67HZcsJigmzl1bE9ET99MzH8GHUb-2277JMlZN0sywe02c3e3OZDMHreUdUUYZjbaKXj-wbPosF3l2ovz85dtueDWo3t2PC5qbxZfn4lCO43eiWU-2fPBGvUdI?purpose=inline)
+- Image top.
+- Category label.
+- Heading.
+- One-sentence description.
+- Explore link.
+- Hover elevation and image zoom.
 
-12
+Click karne par Explore page khulega, relevant category selected hogi.
 
-**Learn first**
+## **Section 1.4 – Solar System Preview**
 
-- Blender interface.
-- Mesh modelling.
-- Object transformations.
-- UV mapping.
-- Materials and shader nodes.
-- Textures.
-- Lighting.
-- Camera.
-- Rigging.
-- Bones and armatures.
-- Weight painting.
-- Animation.
-- GLTF/GLB export.
+[Download wallpapers 4k, Solar system planets, orbits, isometric art, astronomy, universe, Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, Solar system, planets, planetary system, galaxy, Solar system concepts for desktop with resolution 3840x2400. High Quality HD pictures wallpapers](https://images.openai.com/static-rsc-4/OtnyZ-Xyc5nol_qlyie7Mhx_ulG6_7gIdoaVbbuBUtdjkYGuz3OjVogfD-wXE-SFTWXoDpcqTvpGODOtDPjra9myiMhZpPtgU5QVfz7jM69hPdCKxSy-bMk2lIvR_-4sDGMqGniOWRu3RxijKBZUgJhmmg7e-IlAHGAt0PvcXHc?purpose=inline)
 
-**Practice projects**
+[wallpapers4screen.com](https://wallpapers4screen.com/men/download/original/111295?utm_source=chatgpt.com)
 
-1. Simple planet model.
-2. Saturn model.
-3. Asteroid model.
-4. Simple robot body.
-5. Robot face and eyes.
-6. Robot arm and hand.
-7. Rigged robot model.
-8. Robot animations.
+**Heading:** Our Solar System, Up Close
 
-**Then implement**
+**Subtitle:** Discover the Sun, planets and the worlds that orbit around it.
 
-- Custom astronomical assets.
-- Spacecraft models.
-- Cosmos Guide Robot 3D model.
-- Robot animations and expressions.
+**Layout:**
 
-## **Stage 6 — Robot Character, Animation and Interaction**
+- Left: Heading, description and CTA.
+- Right: Solar System 3D preview.
+- Background: #0B1026.
+- Accent: Purple and blue.
 
-New dedicated robot track
+**Buttons:**
 
-[sleek and modern cute robot glossy white body glowing blue eyes free VR / AR / low-poly 3D model | CGTrader](https://images.openai.com/static-rsc-4/jhj8aLhheJbjqWi1wVBtJVAvS01P3uJNuATcSIVsaWrPihTBCxKT_vgK3D4GPbAZHObeOp0RdE1MH2vL7DML3bfobUvkjQP1WVFoz19kjUYE2G-U-nuRBuLL-LeP2QpwsJqciOTxOWLu2Lh5L9fYoLf7QJfPGiAm0kQT5ErIxKA?purpose=inline)
+- Explore Solar System.
+- Meet the Planets.
 
-[Cute blue robot waving hand 3D](https://images.openai.com/static-rsc-4/aNrIy2mv068nDBvx8-6gpobEoS2N2GBi-bzdBBwIwPTfZ10qu81pGEf2ZiNj92jy8F6qqVUkH2hCs3y6bpeUY8PAPSGv7dxVU5AR2NcRnu0_U7dCoqnk2V2_9duFyRAlJFIJHiSxSBLen-O7WxZ6rkupyAZrwrhYfF4IZ2_h1pTWeLp4QXF4mgGwVJNV2hg5?purpose=inline)
+**Preview content:** Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
 
-[企业级 AI 知识库 Agent - 彩讯股份](https://images.openai.com/static-rsc-4/u3wpzEYnUK7g_o72xiQhtlQAUt7o3196Zfr4nihWkydblV5HngJWgptS6sFuRpbaLQVk16npqIPu0XHxXnRqPsxOssx1TTmxw_2c4ouYu7Qd6W6BZ_9uUErtBpY9kC81VNTJoXEM2QeBVVHs2sJbyJMorDr7nb5942ELTHnqW3Q?purpose=inline)
+**Important:** Is preview mein planets ki relative size aur orbital distance ko real-world scale ka representation claim nahi karna.
 
-17
+## **Section 1.5 – Deep Space Preview**
 
-Is track ko sirf 3D model banane tak limited nahi rakhenge. Robot ko character ki tarah develop karenge.
+[James Webb Space Telescope - NASA Science](https://images.openai.com/static-rsc-4/muiUNquarFMip5SKAOYHl5VQwTBhI_AM0atA58Sjb3s4_bLDNmiI4tUaZ6p_wksCZmvkhPVr79MKh1J99w2MYm15Ir_seTdVWe_0uvIjndeElTlFslHoSFkhbwSEK6TLmdQTOUUVvMCbjIbQxzgxxpimGQqZBSkdnTYophB6JXk?purpose=inline)
 
-**6A. Character design**
+[webbtelescope.org](https://webbtelescope.org/contents/media/videos/2022/044/01GGZEJHSG12CM2WH0KK1GP4PP?category=Proposing\&news=true\&utm_source=chatgpt.com)
 
-- Robot personality.
-- Character proportions.
-- Face and digital eyes.
-- Body and limbs.
-- Materials and surface details.
-- Rigging requirements.
+**Heading:** Beyond Our Solar System
 
-**6B. Character animation**
+**Subtitle:** Venture into distant galaxies, nebulae and extraordinary cosmic phenomena.
 
-- Idle animation.
-- Blinking.
-- Head movement.
-- Hand gestures.
-- Greeting.
-- Talking.
-- Thinking.
-- Explaining.
-- Happy and confused expressions.
+**Layout:** Full-width cinematic image background with dark overlay.
 
-**6C. 3D interaction**
+Content center-left:
 
-- User ke click par reaction.
-- Robot ko different positions mein move karna.
-- Camera focus.
-- Animated transitions.
-- Expression based on conversation state.
+- Heading.
+- Description.
+- Explore Deep Space button.
 
-**6D. Voice and lip-sync fundamentals**
+Bottom par 3 category chips:
 
-- Audio playback.
-- Speech timing.
-- Viseme concepts.
-- Mouth movement.
-- Text-to-speech synchronization.
-- Speech-to-text concepts.
-
-**Practice projects**
-
-1. Robot that blinks.
-2. Robot that waves.
-3. Robot with multiple expressions.
-4. Robot that plays a talking animation.
-5. Robot that changes expressions according to selected states.
-
-**Then implement**
-
-Cosmos Explorer ka interactive 3D guide character.
-
-## **Stage 7 — AI Space Guide**
-
-Yahan robot ko actual intelligence milegi.
-
-[Free AI Powered Presentation Maker: A Smarter Way to Build Slides | Power Present](https://images.openai.com/static-rsc-4/HwHNT88GLPO-j97S5fXE4S0rfCFts_mMu-YcOW7tGjaO8uRg4gZHU_7zjdA_2apg-nWGnevQpRqkg2RrQi_86kMakKWUp1rYHbAQ9WAYyHfIU5uqCPTzMePfAvkORgaLYSH-N_ILapW9q_ODuPjjYrhCxBuNA3lqKuU368mc0yQ?purpose=inline)
-
-[powerpresent.ai](https://powerpresent.ai/blog/free-ai-powered-presentation-maker-a-smarter-way-to-build-slides?utm_source=chatgpt.com)
-
-**Learn first**
-
-- Python fundamentals.
-- APIs and JSON.
-- LLM fundamentals.
-- Prompt engineering.
-- System instructions.
-- Context management.
-- Conversation history.
-- Embeddings.
-- Vector databases.
-- Retrieval-Augmented Generation (RAG).
-- Source grounding.
-- Hallucination handling.
-- Tool/function calling.
-
-**Robot-specific knowledge system**
-
-Robot ko verified knowledge provide karenge:
-
-- Cosmos Explorer project description.
-- Approved and implemented features.
-- Product benefits.
-- Current limitations.
-- Future roadmap.
-- Astronomy educational content.
-- Scientific data and sources.
-
-Ek important distinction: project ki information aur astronomy knowledge alag knowledge categories hongi. Robot ko dono ka correct context dena hoga.
-
-**Practice projects**
-
-1. Basic question-answering bot.
-2. Project FAQ chatbot.
-3. Document-based question-answering bot.
-4. Astronomy knowledge assistant.
-5. Source-grounded RAG chatbot.
-
-**Then implement**
-
-- Robot conversation system.
-- Project explanation.
-- Benefits and limitations explanation.
-- Astronomy Q&A.
-- Context-aware assistance.
-- Feature navigation assistance.
-
-## **Stage 8 — Voice AI**
-
-**Learn first**
-
-- Speech-to-text (STT).
-- Text-to-speech (TTS).
-- Microphone permissions.
-- Audio handling.
-- Speech recognition.
-- Audio playback.
-- Voice conversation flow.
-- Error and interruption handling.
-- Lip-sync basics.
-
-**Practice**
-
-1. Text-to-speech application.
-2. Speech-to-text application.
-3. Voice chatbot.
-4. Talking avatar with synchronized animation.
-
-**Then implement**
-
-User robot se bolkar question pooch sakega aur robot voice mein jawab dega.
-
-Yeh advanced feature hoga. Pehle text-based robot ko fully working banayenge.
-
-## **Stage 9 — Astronomy and Scientific Knowledge**
-
-**Learn**
-
-- Solar System.
-- Planetary science.
-- Orbits and gravity.
-- Stars and stellar evolution.
-- Nebulae.
 - Galaxies.
-- Black holes.
-- Exoplanets.
-- Light-years.
-- Astronomical units.
-- Space missions.
-- Scientific data interpretation.
-
-**Practice**
-
-- Planet comparison.
-- Distance calculator.
-- Orbital simulation.
-- Star classification.
-- Astronomy dataset exploration.
-
-**Then implement**
-
-- Solar System Explorer.
-- Deep Space Explorer.
-- Space Missions.
-- Space Science Learning.
-- Robot ke educational knowledge sources.
-
-## **Stage 10 — Backend and Database**
-
-**Learn**
-
-- Node.js.
-- Express.js.
-- REST APIs.
-- HTTP methods.
-- Controllers and routes.
-- Middleware.
-- MongoDB.
-- Mongoose.
-- Database relationships.
-- Authentication.
-- Authorization.
-- Validation.
-- Security.
-- Error handling.
-
-**Practice**
-
-1. CRUD API.
-2. Planet information API.
-3. User authentication API.
-4. Saved discoveries API.
-5. AI chatbot backend prototype.
-
-**Then implement**
-
-- Cosmos Explorer backend.
-- User accounts.
-- Saved discoveries.
-- Knowledge management.
-- Robot conversation API.
-- User preferences.
-
-## **Stage 11 — Data Science and Machine Learning**
+- Nebulae.
+- Black Holes.
 
-**Learn**
+Har chip corresponding category explore karegi.
 
-- Python.
-- NumPy.
-- Pandas.
-- Matplotlib.
-- Statistics.
-- Data cleaning.
-- Exploratory Data Analysis.
-- Scikit-learn.
-- Classification.
-- Clustering.
-- Model evaluation.
-- Computer vision fundamentals.
+## **Section 1.6 – Space Missions**
 
-**Practice**
+[Pourquoi personne n’est retourné sur la Lune depuis 50 ans ? selon un ancien dirigeant de la NASA - Lanature](https://images.openai.com/static-rsc-4/1DGcnBX97yo3ovusDDtydQmxWY-8YinJ6NEPAoxJSBXVR6MXSK5DeKffm5OjLLCaWJ072FFDBDrFgiKrvZGfhob8716xwL4JJOPbuf00U-IxXbvRH84PV50TpWMtdMjQV77p9vvNIKMvTM_ht7fzEDrZWPP3KvL1NjUMv2tBkZA?purpose=inline)
 
-- Exoplanet dataset analysis.
-- Galaxy classification.
-- Star classification.
-- Astronomical data visualization.
+[lanature.ca](https://lanature.ca/2026/04/04/le-dernier-astronaute-sur-la-lune-explique-pourquoi-personne-ny-est-retourne-depuis-50-ans/?utm_source=chatgpt.com)
 
-**Then implement**
+**Heading:** Humanity's Journey Into Space
 
-- Astronomy Data Explorer.
-- AI/ML Laboratory.
-- ML-powered astronomy experiments.
+**Subtitle:** Discover the missions expanding our understanding of the cosmos.
 
-## **Stage 12 — Space Robotics Simulation**
+**Layout:** Left heading and description, right mission image, followed by three mission cards.
 
-[Explore a Martian Crater With NASA's New Interactive Tools](https://images.openai.com/static-rsc-4/wOCAR9U-V2GpunIUMkqHKLb5hO6-budurAbpQBBcm_YmCvCLBGt-eHqgVefDJe6daosqsuv72HlojthjDI0EkE37eoEiSm6Lmm34aAx_Aw1H1ovJ5gk8xyV0N-Z1_EtfO-uKA9vAodm4qwX_Ztc5IIVFC8_ydC3fw4VB-_N6U4g?purpose=inline)
+Initial featured examples:
 
-[強力模擬引擎 NVIDIA Isaac Sim 現正公開測試中，讓大家有機會能體驗機器模擬引擎的精隨 - 映CG 媒體 | InCG Media](https://images.openai.com/static-rsc-4/cWePVDW1NvRHkE-bOQWzXmYBYQjjsMd6kT0QGJHgnCd_vshemiWaawKxGH_iUQzlTR6FH2fxQAvG1sdNCpGkkbY0y3-dENfmaj1-mVXmNrJdcvgdVgm6eNMN2XrrXo4uUqRzFnvafH9a-SR3fCqb3cqEQTzs2IFL4YoG8BqEIVg?purpose=inline)
+- Voyager.
+- James Webb Space Telescope.
+- Mars Perseverance.
 
-[How Rovers Use Machine Learning to Navigate Mars and the Moon | by Ayaan Naha | Medium](https://images.openai.com/static-rsc-4/Ub97ydFvV38KevB9NncUUZUqKW_DuE0x0K32xwdBZXm6BmZ1lPLCc2l36Dp5aSj75SaI0oR2Epy81a-EWBbgJLlBOtdHmPCxx0db9H5UW6WqMpq_9U7idgJi3OuVUJdepWZiEb0Kj6heOaS-2k7jOFGvibU9ge8B7o2Mi8q4jYk?purpose=inline)
+Inke facts aur status authoritative sources se verify karne hain.
 
-13
+Card information:
 
-**Learn**
+- Mission name.
+- Space agency.
+- Objective.
+- Mission image.
+- Learn More.
 
-- 3D coordinate systems.
-- Vectors and transformations.
-- Robotics basics.
-- Kinematics.
-- Collision detection.
-- Physics fundamentals.
-- Pathfinding.
-- Sensor simulation.
+## **Section 1.7 – Learn Astronomy**
 
-**Practice**
+[CardDia Solar System Objects, Stars and Galaxies Flashcards | First Light Optics](https://images.openai.com/static-rsc-4/iX9WXXUtIzVNuwj8TYzkOD_7a1s27Rop-LwtDM2gIZSeVz74jFPjq_zM2WCH5ll-NfLPceR6HfeA7fXlomTNjK1kQhD-kCavELHAUSMyvqABbifmhHeOam4vhqXUY0pXsB0LofFpjqGj97UCFZzMqrGaFjJ72IlPInu2chYZD30?purpose=inline)
 
-- Moving robot.
-- Robot arm.
-- Obstacle detection.
-- Rover navigation.
+[firstlightoptics.com](https://www.firstlightoptics.com/books/carddia-solar-system-objects-stars-and-galaxies-flashcards.html?utm_source=chatgpt.com)
 
-**Then implement**
+**Heading:** Understand the Science Behind the Stars
 
-- Virtual Mars Rover.
-- Interactive terrain.
-- Robot controls.
-- Obstacle avoidance simulation.
+**Subtitle:** Build your understanding of space, one discovery at a time.
 
-## **Stage 13 — Professional Engineering and Launch**
+**Four learning cards:**
 
-**Learn**
+1. Astronomy Basics.
+2. Our Solar System.
+3. Stars and Galaxies.
+4. The Universe and Cosmology.
 
-- JavaScript and React testing.
-- Backend testing.
-- API testing.
-- 3D performance profiling.
-- Lazy loading.
-- Asset compression.
-- Code splitting.
-- Docker.
-- CI/CD.
-- Deployment.
-- Logging and monitoring.
-- Security review.
-
-**Practice**
-
-- Test a React application.
-- Deploy a small full-stack project.
-- Optimize a Three.js scene.
-
-**Then implement**
-
-- Cosmos Explorer testing.
-- 3D optimization.
-- Production deployment.
-- Monitoring and maintenance.
+Each card:
 
-# **4. Robot development ka complete separate roadmap**
+- Topic illustration.
+- Level: Beginner / Intermediate.
+- Estimated learning time.
+- Start Learning CTA.
 
-Robot ko banane ke liye hum ye exact sequence follow karenge:
+Learning time actual content ke basis par assign karna hai.
 
-## **Cosmos AI Space Guide — Build Sequence**
+## **Section 1.8 – Meet COSMO**
 
-1. **Robot Product Design**
+[3D Minimalist Mascot Brand Renders ChatGPT Image Prompt | PromptBase](https://images.openai.com/static-rsc-4/0fINpn2wkaLSqCyeiDwk34FJzjxUCg_Lhngc5ETF-hjlhxBoBlIwSH6SbGqOMxjDZAtPVrQLTXtLOVsDqDo844yaO783I01qGXd9UBhbD06jbV17-v5Zl3X5rUYh_waEoZKja02JmKs_NguFVVTrH2TB1itiUBdj_E_taCDWOyQ?purpose=inline)
 
-   Personality, appearance, responsibilities, knowledge boundaries aur conversation flow.
+[promptbase.com](https://promptbase.com/prompt/3d-minimalist-mascot-brand-renders-2?utm_source=chatgpt.com)
 
-   Design first
-2. **3D Character Modelling**
+**Heading:** Meet COSMO – Your Guide to the Universe
 
-   Blender mein robot ka body, head, eyes, hands aur surface details.
-3. **Rigging and Animation**
+**Subtitle:** Curious about a planet, galaxy or cosmic mystery? COSMO is here to help you explore and understand.
 
-   Bones, expressions, blinking, waving, talking aur gestures.
-4. **Web Integration**
+**Layout:**
 
-   Three.js / React Three Fiber ke through browser mein robot render karna.
-5. **Interactive Behaviour**
+- Left: COSMO character.
+- Right: Heading and content.
+- Accent: Purple glow.
+- CTA: Ask COSMO.
 
-   Click, hover, greeting, thinking, explaining aur response states.
-6. **AI Knowledge Brain**
+**Features listed:**
 
-   Project documentation aur verified astronomy information ke through answers.
-7. **Conversation System**
+- Learn astronomy concepts.
+- Explore celestial objects.
+- Get help navigating Cosmos Explorer.
 
-   Chat UI, conversation history aur contextual responses.
-8. **Voice and Lip Sync**
+Ye actual capabilities UI mein tabhi represent karenge jab implement ho jaayengi.
 
-   Speech-to-text, text-to-speech aur talking animation synchronization.
-9. **Final Robot Testing**
+## **Section 1.9 – Final CTA**
 
-   Accuracy, interaction, animation, performance, accessibility aur response quality.
+[Imperium on Steam](https://images.openai.com/static-rsc-4/BrpHn348jmJrshopIR2a9Io8L1RQ7ePChdsg_7ZgyI5m2akC-3dFNtFHYgNj_R7gkMGcvS6LmyN3ztRc4cE8FGPI3nGYzQ6PKvTFQoVnpmph6LnmEgFVlV1pbEEpnCrm_7EaqWVzHwSEpBXn59eNFjlJf25aj1TJiGAC4qzTgk4?purpose=inline)
 
-**Robot ke liye meri important recommendation:** Pehle scripted welcome aur FAQ robot banayenge. Uske baad AI chatbot, phir voice interaction. Isse tum ek saath Blender, Three.js, AI aur audio technologies se overwhelm nahi hogi.
+[store.steampowered.com](https://store.steampowered.com/app/4806180/Imperium/?utm_source=chatgpt.com)
 
-# **5. Recommended technology stack**
+**Heading:** The Universe Is Waiting to Be Explored.
 
-| Area            | Technology                        |
-| --------------- | --------------------------------- |
-| Frontend        | React, JavaScript                 |
-| Styling         | CSS / Tailwind                    |
-| Routing         | React Router                      |
-| 3D engine       | Three.js                          |
-| React 3D        | React Three Fiber                 |
-| 3D helpers      | Drei                              |
-| 3D modelling    | Blender                           |
-| 3D asset format | GLB / GLTF                        |
-| Animation       | Blender + Three.js                |
-| Backend         | Node.js + Express                 |
-| Database        | MongoDB                           |
-| AI              | LLM API + RAG                     |
-| AI services     | Python, where justified           |
-| Voice           | Speech-to-text + Text-to-speech   |
-| Data Science    | Pandas, NumPy, Matplotlib         |
-| ML              | Scikit-learn, later PyTorch       |
-| Robotics        | Three.js physics/simulation tools |
-| Version control | Git + GitHub                      |
-| Deployment      | Suitable cloud hosting + Docker   |
+**Subtitle:** Start your journey and discover what lies beyond.
 
-Is stack ko final lock karne se pehle har technology ki necessity aur compatibility check karenge.
+**Button:** Begin Exploring → `/explore`
 
-# **6. Actual project implementation order**
+## **Section 1.10 – Footer**
 
-Learning tracks ke baad Cosmos Explorer ko is order mein build karna best rahega:
+Four-column desktop layout:
 
-| Build order | Project module                         |
-| ----------- | -------------------------------------- |
-| 1           | Responsive website foundation          |
-| 2           | Main landing experience                |
-| 3           | Navigation and reusable UI             |
-| 4           | First 3D space scene                   |
-| 5           | Realistic planet viewer                |
-| 6           | Solar System Explorer                  |
-| 7           | Cosmos AI Robot — 3D character         |
-| 8           | Robot animations and interaction       |
-| 9           | Deep Space Explorer                    |
-| 10          | Space Missions                         |
-| 11          | Space Science Learning                 |
-| 12          | Astronomy Data Explorer                |
-| 13          | Backend, database and authentication   |
-| 14          | AI Robot knowledge and conversation    |
-| 15          | Voice interaction                      |
-| 16          | AI/ML Laboratory                       |
-| 17          | Space Robotics Simulation              |
-| 18          | Final testing, optimization and launch |
+| Column  | Content                              |
+| ------- | ------------------------------------ |
+| Cosmos  | Logo, tagline, short description     |
+| Explore | Explore, Solar System, Deep Space    |
+| Learn   | Missions, Learn, Astronomy Resources |
+| Account | Sign In, Sign Up, Profile            |
 
-Yeh order provisional hai. Stage 0 ke approved MVP aur dependencies ke according final build sequence decide hoga.
+Bottom:
 
-# **7. Learning completion tracker**
+- Copyright.
+- Privacy Policy.
+- Terms.
+- Data and image credits.
 
-Is tracker ko hum actual project work ke saath maintain karenge.
+**Home Page completion checklist**
 
-**Learning roadmap**
+- All 10 sections designed.
+- Correct images selected.
+- Typography and spacing consistent.
+- Buttons navigate correctly.
+- No fake data.
+- Mobile and tablet layouts.
+- Keyboard accessibility.
+- Performance optimized.
+- No broken images or routes.
 
-# **0/13**
+# **PAGE 02 – EXPLORE PAGE**
 
-**1. Web Development Foundation**
+MVP – High Priority
 
-HTML, CSS, JavaScript, Git
+[OVAN Interactive Space Educational Web Platform :: Behance](https://images.openai.com/static-rsc-4/wTw48lYPJEx9Soy0ZO5q2TtrvQNQ3CthB_r9uuNbLufMyfK_HzhZnH76J3203CSwwincHtyy3pZlrEFmi0Z3YxqiEZwSpsUFpYf8Ihl6fqTz_sgIFE4qBL9g_zPLxt-NmiWT1Zn08ixwak4Q6vQERDmIFSCTDij5GnrPUcPw-0s?purpose=inline)
 
-**2. React Development**
+[behance.net](https://www.behance.net/gallery/102805361/OVAN-Interactive-Space-Educational-Web-Platform?utm_source=chatgpt.com)
 
-Components, Hooks, Routing
+**Purpose:** User ko universe ke different celestial objects discover karne ka organized interface dena.
 
-**3. UI/UX Design**
+## **Section 2.1 – Page Header**
 
-Figma, wireframes, design system
+**Eyebrow:** UNIVERSE EXPLORATION
 
-**4. Three.js & 3D Graphics**
+**Heading:** Discover the Cosmos
 
-3D scenes, materials, lighting
+**Description:** Explore the extraordinary objects, systems and structures found throughout our universe.
 
-**5. Blender & 3D Assets**
+Background: Dark navy + subtle star field.
 
-Modelling, textures, export
+## **Section 2.2 – Search Area**
 
-**6. Robot Character & Animation**
+[Day #22 of 30: Designed a search bar #DailyUI by Vishal on Dribbble](https://images.openai.com/static-rsc-4/5rZ2mHmOcP7O-E3UhbPJ30tmOCKFjHQfmfSxNVv51Vi0XSEBaC9HrCmN9O4UOC4G3nBx7Eqi2qvqAMOcFC4Epd7Z-4cFyBlBNScyXhWu0n7MTzU31NtXSKQai_WtI8jkP7nq55rpfEdkdhYlCprEkOY46IN-AeQNanNEtDTfTRE?purpose=inline)
 
-Rigging, expressions, interaction
+[dribbble.com](https://dribbble.com/shots/24213507-Day-22-of-30-Designed-a-search-bar-DailyUI?utm_source=chatgpt.com)
 
-**7. AI Space Guide**
+- Wide search bar.
+- Placeholder: `Search planets, galaxies, moons, stars...`
+- Search icon.
+- Clear search button.
+- Suggested searches.
+- Search result count.
 
-LLM, RAG, knowledge system
+## **Section 2.3 – Category Filters**
 
-**8. Voice AI**
+Horizontal filter bar:
 
-STT, TTS, lip-sync
+- All Objects.
+- Planets.
+- Moons.
+- Stars.
+- Galaxies.
+- Nebulae.
+- Black Holes.
 
-**9. Astronomy**
+Active filter: Purple background.
 
-Space science and scientific data
+Inactive filter: Dark navy with subtle border.
 
-**10. Backend & Database**
+## **Section 2.4 – Object Cards**
 
-Node, Express, MongoDB
+[AstroPlanner | Devpost](https://images.openai.com/static-rsc-4/C1h3knaQUJH7VuDrgP0pd7PhYiZaPsUP3fobZ1htkBRKSoQmfTLF747K-Hc7uLhFrUeLFiWDTqFcu_a7C0yepTpWUjY5ApyQTaw_zi_H7dlffY-K3j-fNV0UCIPcFJhh7D1eJsU6Ot8Lx9dED32RASu-joXmJT8YlbEgL3lnO0o?purpose=inline)
 
-**11. Data Science & ML**
+[devpost.com](https://devpost.com/software/astroplanner?utm_source=chatgpt.com)
 
-Python, EDA, classification
+Desktop: 3-column grid.
 
-**12. Robotics Simulation**
+Each card contains:
 
-Kinematics, navigation, physics
+1. Object image.
+2. Object name.
+3. Category.
+4. Short description.
+5. One scientific fact.
+6. View Details.
+7. Save icon.
 
-**13. Testing & Deployment**
+Card click opens Object Details.
 
-Optimization, Docker, launch
+## **Section 2.5 – Filtering and Sorting**
 
-Yeh personal progress tracker hai. Kisi phase ko complete tabhi mark karna jab uski practice aur project implementation review ho chuki ho.
+Filters:
 
-# **8. Har phase ka completion rule**
+- Object category.
+- Planetary system.
+- Object type.
+- Distance range, when comparable data exists.
 
-Kisi bhi technology ko sirf videos dekhne se complete nahi maanenge.
+Sorting:
 
-| Level        | Completion condition                         |
-| ------------ | -------------------------------------------- |
-| Learn        | Concepts khud explain kar pao                |
-| Practice     | Exercises independently kar pao              |
-| Mini project | Working prototype khud bana pao              |
-| Debug        | Common errors identify aur fix kar pao       |
-| Implement    | Cosmos Explorer feature integrate kar pao    |
-| Review       | Testing, optimization aur notes complete hon |
+- Alphabetical.
+- Distance.
+- Size.
+- Recently added.
 
-# **9. Ab hum kaise start karenge?**
+Unavailable values should not silently be treated as zero.
 
-Tumhara Stage 0 complete hai. Isliye mera suggestion hai ki hum Stage 2 planning ko bhi complete karein, lekin uske saath ek dedicated **Technology Learning Roadmap** document banayein. Ismein approved MVP ke har feature ke saamne prerequisite skills, practice projects aur implementation tasks mapped honge.
+## **Section 2.6 – Empty and Loading States**
 
-Recommended next step
+Search results na milne par:
 
-**Create:&#x20;**`COSMOS_EXPLORER_LEARNING_AND_BUILD_ROADMAP.md`
+**No cosmic discoveries found.**
 
-Is document mein hum:
+Try another search or adjust your filters.
 
-- Stage 0 ke PRD se actual MVP features nikalenge.
-- Har feature ki required technologies identify karenge.
-- Learning prerequisites map karenge.
-- Independent practice projects define karenge.
-- Cosmos implementation tasks define karenge.
-- Robot ke liye separate skill dependencies add karenge.
-- Completion criteria aur progress tracker banayenge.
+Loading par skeleton cards.
 
-**Ek final important baat:** Tumhe saari technologies ek saath nahi seekhni hain. Pehle 3D fundamentals aur React ko strong karenge, phir Blender aur robot character par aayenge. AI aur voice ko tab add karenge jab robot ka 3D body aur basic interaction properly working hoga.
+Error par retry action.
 
-Is tarah Cosmos Explorer tumhara sirf ek project nahi rahega—yeh tumhara complete Full-Stack + 3D Graphics + AI + Data Science + Robotics learning journey banega. 🌌
+**Page 02 development tasks**
+
+- Search state.
+- Filter state.
+- Sort state.
+- Data-driven cards.
+- Pagination or load-more strategy.
+- Saved-object interaction.
+- URL query synchronization (optional).
+- Responsive grid.
+
+# **PAGE 03 – OBJECT DETAILS**
+
+MVP – High Priority
+
+[Ramya Sandadi — Designer & AI Developer](https://images.openai.com/static-rsc-4/e-3Dv2azfxnU8Ok_FnK7E49tJPXx7NKa22cMtvrUIlZnRfm13xbAPgrphv58wq4DV0U_UsghhB-NzbOSuIe2GIqwSAU-lDzsTBLvwEEoCOeQglBhB_5cb2AwAYslXXbVdHKukPsNFTp393rlnIVfRPwRJ16hvHZ_mtDR0kAqbPw?purpose=inline)
+
+[ramyasandadi.com](https://ramyasandadi.com/?utm_source=chatgpt.com)
+
+**Purpose:** User kisi ek celestial object ke baare mein detailed scientific information samajh sake.
+
+Example: Saturn.
+
+### **Section 3.1 – Object Hero**
+
+Desktop:
+
+- Left 55%: Large planet image or 3D preview.
+- Right 45%: Information.
+
+Content:
+
+**SATURN**
+
+*The Ringed Giant*
+
+"Saturn is a gas giant known for its spectacular ring system."
+
+Buttons:
+
+- Explore in 3D.
+- Save Discovery.
+
+### **Section 3.2 – Quick Facts**
+
+Information cards:
+
+- Diameter.
+- Mass.
+- Distance from Sun.
+- Orbital period.
+- Rotation period.
+- Number of confirmed moons (with source and update date).
+
+### **Section 3.3 – About This Object**
+
+Scientific explanation:
+
+- Introduction.
+- Formation.
+- Composition.
+- Atmosphere.
+- Interesting features.
+
+### **Section 3.4 – Physical Characteristics**
+
+- Rings.
+- Moons.
+- Temperature.
+- Internal structure.
+
+### **Section 3.5 – Exploration History**
+
+Related missions and discoveries.
+
+### **Section 3.6 – Sources**
+
+Every scientific fact ke saath source reference.
+
+### **Section 3.7 – Related Objects**
+
+Jupiter, Uranus, Neptune etc.
+
+**Development:** Dynamic route `/explore/:objectId`, reusable data-driven layout, save API and 3D viewer integration.
+
+# **PAGE 04 – SOLAR SYSTEM**
+
+MVP – Core experience
+
+[Когда будет апрельский парад планет](https://images.openai.com/static-rsc-4/A-6oRGePMJvzDLVsRk4BI8JreRm8OgZ05dgm9l3lhN6BbRwNEaeizoaZgZa5MGBmtQqB58nQizf7d-GLic3ddLNNxSo1pAH-bntaMVk6Snd1is28ttwt-9C2INm32gyM8Fr1jwae7JNXWdj1iwjjfn0MdgFsdOi_azlO-QXhggc?purpose=inline)
+
+[absatz.media](https://absatz.media/news/159605-solnce-zakroet-svoimi-luchami-aprelskij-parad-planet?utm_source=chatgpt.com)
+
+**Purpose:** Users ko interactive 3D solar system exploration experience dena.
+
+## **Section 4.1 – Header**
+
+**Heading:** Explore Our Solar System
+
+**Description:** Discover the Sun and the worlds that orbit around it.
+
+## **Section 4.2 – 3D Viewport**
+
+[Atlas26 – Real-time 3D Solar System Simulation with Three.js - Showcase - three.js forum](https://images.openai.com/static-rsc-4/th0HJuMSG-bxTXBBvJb3ObVLw1yu-Kce1EJVVnnDyz4_u7IGrDR7CpcXuO3zmul2tUg9exMgcpdU7BjqVCguCaiL5aQ2nUTzOt2LRYdP_ThT-0U97vvlfAGad0pjuxS9IpyvBFLJ04ZNF0FgHVmT65EaHmHNyk02QHtfC2NOWVo?purpose=inline)
+
+[discourse.threejs.org](https://discourse.threejs.org/t/atlas26-real-time-3d-solar-system-simulation-with-three-js/90706?utm_source=chatgpt.com)
+
+Layout:
+
+- Main viewport: 75% width.
+- Information panel: 25% width.
+- Full dark background.
+
+Viewport controls:
+
+- Rotate.
+- Zoom.
+- Optional pan.
+- Reset camera.
+- Toggle planet labels.
+- Toggle orbit paths.
+
+## **Section 4.3 – Planet Selection**
+
+Bottom object selector:
+
+Sun | Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune
+
+Selected planet par camera smoothly focus karega.
+
+## **Section 4.4 – Planet Information Panel**
+
+Example:
+
+**SATURN**
+
+- Type: Gas Giant.
+- Diameter.
+- Distance from Sun.
+- Orbital period.
+- Rotation period.
+
+Actions:
+
+- View Details.
+- Ask COSMO.
+
+## **Section 4.5 – Educational Scale Note**
+
+"Planet sizes, distances and orbital motion may be visually adjusted to make the solar system easier to explore."
+
+## **Section 4.6 – Learning Content**
+
+- How the Solar System formed.
+- Why planets orbit the Sun.
+- Inner vs outer planets.
+- Dwarf planets (clearly distinguished).
+
+**Development learning:** Three.js scene, cameras, meshes, materials, textures, lighting, raycasting, controls, animation and performance.
+
+# **PAGE 05 – DEEP SPACE**
+
+MVP
+
+[Top 100 Images |ESA/Webb](https://images.openai.com/static-rsc-4/kRj85LjUxw2aFRL1ePHJPz4tDtz1fbKfAeLBURHe0tavlYjmt-jz8nqYvzdKRj6mtkXiIbuVrs-35WV0Ltla1dZyPs17XDWkXEI21rjv6x2rpeIFZNgHN-0E5djihflwYYKp-KPtSC6w9e41xRyY6qmLtFHzAbnNE8gLhJP3FPY?purpose=inline)
+
+[esawebb.org](https://esawebb.org/images/archive/top100/?utm_source=chatgpt.com)
+
+**Hero heading:** Journey Beyond the Familiar.
+
+**Subtitle:** Discover galaxies, nebulae, star clusters and the mysteries of deep space.
+
+### **Section 5.1 – Featured Deep Space**
+
+Large featured image with:
+
+- Object name.
+- Category.
+- Scientific introduction.
+- View Details.
+
+### **Section 5.2 – Galaxy Collection**
+
+[APOD: 2026 January 8 - IC 342: Hidden Galaxy in Camelopardalis - NASA Science](https://images.openai.com/static-rsc-4/1-MLaHmglwLO5lIafYiLDepkeokehRCO6mi9ndyb-I_L-GunYAiNIBBpdxPEtW6yaoEXl5vEaCiUlutZ4uhuKZgT6dSw0LubcfWCvLGw-dGxD10lyVvxnkvR57xWa-xloyTkrUDR2kLSDbHvP1iqtcan1LJaC4URekztNLhOzpQ?purpose=inline)
+
+[science.nasa.gov](https://science.nasa.gov/image-article/apod-2026-january-8-ic-342-hidden-galaxy-in-camelopardalis/?utm_source=chatgpt.com)
+
+Examples:
+
+- Milky Way.
+- Andromeda.
+- Whirlpool Galaxy.
+
+### **Section 5.3 – Nebula Collection**
+
+[James Webb : des images spectaculaires de la nébuleuse Orion saisies par le télescope](https://images.openai.com/static-rsc-4/m4OktOvdvBBJELzjSb_QLM63okyXQj4vmxT8567BdvSRPO7iFAiDfjjdoMFeOoFKsEhhf-He6r_esb56114B8lzoNrRSoyn5nHNt1LvecCCKN_vQpPEyGE2kZtTPd5F1ej3c49AJC8Yo2MhymAm0laAiQOQAQa-AnqYWhwhoE8g?purpose=inline)
+
+[rtl.fr](https://www.rtl.fr/actu/sciences-tech/james-webb-des-images-spectaculaires-de-la-nebuleuse-orion-saisies-par-le-telescope-7900184818?utm_source=chatgpt.com)
+
+Examples:
+
+- Orion Nebula.
+- Eagle Nebula.
+- Crab Nebula.
+
+### **Section 5.4 – Black Holes**
+
+[Exclusive: Inside the Quest to Create the First-Ever Movie of A Black Hole](https://images.openai.com/static-rsc-4/5vEYF_-THB59pUHhd0wwgYQ9rGKcd9xyju_lSanvRZm44SxFIsQT_WZ2VbO_SLjY4U1i3dXeqYk0ucX9pLiwudMxZCDbdYsVftq5nw-LwueH_e_GDNCiwsEGGNT_VINIGkCqP7ySDCFwEbfc0ldFhofmMc87yiaYwuNJByqdOIw?purpose=inline)
+
+[inverse.com](https://www.inverse.com/science/exclusive-inside-the-quest-to-create-the-first-ever-movie-of-a-black-hole?utm_source=chatgpt.com)
+
+Scientific visualizations with clear explanatory captions.
+
+### **Section 5.5 – Star Clusters**
+
+- Open clusters.
+- Globular clusters.
+
+### **Section 5.6 – Deep Space Facts**
+
+Short educational content with verified sources.
+
+### **Section 5.7 – Related Discoveries**
+
+Related object cards.
+
+**Development:** Category-based data model, image gallery, filters, detail pages, source management.
+
+# **PAGE 06 – MISSIONS**
+
+MVP
+
+[New Horizons sends back images from the edge of the solar system - Earth.com](https://images.openai.com/static-rsc-4/A6vALiBq2m3SFi8UHz7mQA3X5JUVTOsjA8wN07R2FEdFqcL6AgFWHnM9HCzXH8jndzu8MROvO9sHHs_iyLlVarl2I8kADBjuBGZp9I4dOxuEPY2ll0SUABzYxhvNOIywsj32C0s8EQ00rVGnmcWLVpE--9SHM0S2v-a0HXBczzw?purpose=inline)
+
+[earth.com](https://www.earth.com/news/new-horizons-ultima-thule/?utm_source=chatgpt.com)
+
+**Hero heading:** Missions That Expand Our Horizons.
+
+**Subtitle:** Follow humanity's journey to understand the universe.
+
+### **Section 6.1 – Featured Mission**
+
+Large mission image.
+
+Example: James Webb Space Telescope.
+
+Information:
+
+- Mission name.
+- Agency.
+- Mission purpose.
+- Launch date.
+- Current status with verified source.
+
+### **Section 6.2 – Mission Categories**
+
+- Space Telescopes.
+- Planetary Exploration.
+- Mars Missions.
+- Lunar Exploration.
+- Deep Space Missions.
+
+### **Section 6.3 – Mission Cards**
+
+Each card:
+
+- Mission photograph.
+- Mission name.
+- Agency.
+- Objective.
+- Learn More.
+
+### **Section 6.4 – Mission Details**
+
+- Overview.
+- Scientific objectives.
+- Spacecraft.
+- Timeline.
+- Discoveries.
+- Mission data and sources.
+
+### **Section 6.5 – Mission Timeline**
+
+Chronological events.
+
+**Important:** Historical dates and live status should come from authoritative sources, not manually invented content.
+
+# **PAGE 07 – LEARN**
+
+MVP
+
+[COSMOS 101 — Visual Astronomy Course · AI-Built Education App Showcase | Go2Run](https://images.openai.com/static-rsc-4/xwvDwKHaJyXd4Y3TlKLr_IyFWcIr_6i_ugqRtN8r1cMykPqpHtYf2GH2HlOMMDXLiHbIPdh6WSM_VAnT6YvLUuV9b2rTrR3lbPFQSz5Zzy2AiCrwWwWpX5wCl8U8bewBtgQuAxEdbqZaRMs8x0wVMNJduFL44cjnZjC2ZWjlFiU?purpose=inline)
+
+[go2run.ai](https://go2run.ai/showcase/cosmos?utm_source=chatgpt.com)
+
+**Hero heading:** Learn the Language of the Universe.
+
+**Subtitle:** Start with the fundamentals and gradually explore the science of space.
+
+### **Section 7.1 – Learning Hero**
+
+- Heading.
+- Description.
+- Start Learning CTA.
+
+### **Section 7.2 – Learning Paths**
+
+| Path               | Topics                        |
+| ------------------ | ----------------------------- |
+| Beginner Astronomy | Stars, planets, galaxies      |
+| Solar System       | Sun, planets, moons           |
+| Stellar Science    | Star life cycles              |
+| Galactic Science   | Galaxies and structures       |
+| Cosmology          | Universe, expansion, Big Bang |
+
+### **Section 7.3 – Topic Cards**
+
+Each card:
+
+- Illustration.
+- Topic.
+- Level.
+- Duration.
+- Lesson count.
+
+### **Section 7.4 – Featured Lessons**
+
+- What is a star?
+- How do planets form?
+- What is a galaxy?
+- How do black holes work?
+
+### **Section 7.5 – Learning Progress**
+
+Logged-in users:
+
+- Completed lessons.
+- In-progress lessons.
+- Saved topics.
+
+Guest users:
+
+- Preview lessons.
+- Optional sign-up prompt for progress saving.
+
+### **Section 7.6 – Quiz System**
+
+Future extension:
+
+- MCQs.
+- Score.
+- Explanations.
+- Retry.
+
+# **PAGE 08 – AUTHENTICATION**
+
+MVP
+
+[🌌 Nebula Works – A Futuristic Admin Dashboard Built with Pure HTML/CSS/JS - DEV Community](https://images.openai.com/static-rsc-4/bTKeALP-ReDjx9wyD60J8ib5HXVcrj1-fNWzzZfF6FCXYyK_UEE_8oPGlcyxMePWF1WGuevRJG5aoRC8RUHTSAo1Ut6LH0qYwiv3V0uqBRqIDmFKSLKRQooaZ9V3e-PsLGqZh11KKVlwuhha5gC-s2jIL15841ErT-UjluRHSOw?purpose=inline)
+
+[dev.to](https://dev.to/vidakhoshpey22/nebula-works-a-futuristic-admin-dashboard-built-with-pure-htmlcssjs-3ka1?utm_source=chatgpt.com)
+
+**Sign Up layout**
+
+Desktop two columns:
+
+- Left: Cinematic space visual and welcome text.
+- Right: Registration form.
+
+Heading: **Begin Your Cosmic Journey**
+
+Fields:
+
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+
+CTA: Create Account.
+
+**Sign In**
+
+Heading: **Welcome Back, Explorer**
+
+Fields:
+
+- Email.
+- Password.
+
+CTA: Sign In.
+
+Also:
+
+- Forgot password.
+- Sign-up link.
+- Validation messages.
+- Loading states.
+- Authentication errors.
+
+Google authentication deferred.
+
+# **PAGE 09 – PROFILE**
+
+[Fusing NASA Data with AI: How I Built CosmoDex and Won the MLH Data Hackfest! - DEV Community](https://images.openai.com/static-rsc-4/HRRssdbSKYpFYt-cBuqb5t_PfjOcR6znWIlqHidt7FXtcsygwmdO_HBwtKPPkxbVztM0-2eXJDRAAEt1DEQpMVjGx1YFsyqCFjvsU4H6O05PVktQP29DhQyMZgVFeLLPpPXZZha3_VZOYcvUQCU2gyS2wH7-hB1OZ0P9w12CMHw?purpose=inline)
+
+[dev.to](https://dev.to/deeptej/fusing-nasa-data-with-ai-how-i-built-cosmodex-and-won-the-mlh-data-hackfest-5fmm?utm_source=chatgpt.com)
+
+**Heading:** Your Explorer Profile
+
+Layout:
+
+- Left sidebar: Profile navigation.
+- Right content: Main dashboard.
+
+Sections:
+
+- Profile information.
+- Account details.
+- Saved Discoveries.
+- Learning Progress.
+- Account Settings.
+
+Guest users ko profile-specific content ke liye sign-in prompt milega.
+
+# **PAGE 10 – SAVED DISCOVERIES**
+
+[OVAN Interactive Space Educational Web Platform :: Behance](https://images.openai.com/static-rsc-4/-kudwidmmNkVMHy8nRFm8MmzVBPTJXOE769rBuYb_TFwIQJ9P1QOSxlsFLf2-N8sn6jWoq1E_O8snGm6ets0ZNPg9CNMES73TeAZXYE7JVUrNJT5io9Gbwu76HW_d5K2AmWhWYb3nyKYex0IZagNFyMRi_h6408X0yRU6K5JtY8?purpose=inline)
+
+[behance.net](https://www.behance.net/gallery/102805361/OVAN-Interactive-Space-Educational-Web-Platform?utm_source=chatgpt.com)
+
+**Heading:** Your Cosmic Collection
+
+- Saved planets.
+- Saved moons.
+- Saved galaxies.
+- Saved missions.
+- Saved learning resources.
+
+Features:
+
+- Remove saved item.
+- Open details.
+- Category filtering.
+- Empty state.
+
+# **PAGE 11 – LEARNING PROGRESS**
+
+[Cosmic Classroom - Your Pocket Portal to the Cosmos](https://images.openai.com/static-rsc-4/-arEEbtmm-GHiiTkMc_3gxi_fmJpZhf4D8pIRqjVU2c8GCXno4P2c3i9wSS4tEOYG8Lpi9igud6pH2Fa7E88LDOWjMWuMVUjYg8E5d5VpDFCuJY4jVEEPBqIpiUh0fP0RvyauBeZIRYzcvQuYVqdno2BodLg_vLxK-F9x2DhamE?purpose=inline)
+
+[cosmic-classroom.com](https://www.cosmic-classroom.com/?utm_source=chatgpt.com)
+
+**Heading:** Your Learning Journey
+
+Information:
+
+- Lessons completed.
+- Lessons in progress.
+- Learning paths.
+- Topic-wise progress.
+- Recent activity.
+
+Charts and percentages sirf actual persisted user progress se calculate honge.
+
+# **PART 4 – Global components: exact specifications**
+
+Ye components multiple pages par appear honge. Inka independent design document hona chahiye.
+
+## **4.1 COSMO AI Modal**
+
+MVP interface, AI integration later
+
+[Alfred: The AI Assistant for Modern Developer Portals - Treblle](https://images.openai.com/static-rsc-4/blK27kyIwnaZJGe-jvqb5Vt4OPvlHJBIAdP0If3qcrsjLNrXPU9pNkS9puNVwuYsUzuhfbQH8Kev7SeaoFYwAWYBfEuPjUWRsWnALfHMYv_pwIpky01SImmSBYWc-BOYBNudJvKcoDadFqpPpQmAzoU6y2D5eqRxmOVUENyPpPQ?purpose=inline)
+
+[treblle.com](https://treblle.com/blog/alfred-the-ai-assistant-for-modern-developer-portals?utm_source=chatgpt.com)
+
+**Modal layout**
+
+**COSMO**
+
+Your AI Space Guide
+
+[Spaceman](https://images.openai.com/static-rsc-4/GzBwHyyqZUMlwFV5F1WVwonfd3KQnGuGEyCO87xo7unpexS1fqZECM96X9JZdEOiEOOKlR7yx92Mo_9zisKBEkzCSYqnR6sIUL3YaQVxJZvdqu5f9u-4_aRhuzph2F_C13p0eXJBLFZUFMGiOnlpOXdnckl1t7_ifvOTKS2Byf8?purpose=inline)
+
+# **Hello, Explorer!**
+
+I'm COSMO. Let's discover the universe together.
+
+**What would you like to explore?**
+
+Why does Saturn have rings?
+
+How are stars born?
+
+What is a black hole?
+
+Ask COSMO anything about space...
+
+### **Design breakdown**
+
+| Element    | Specification             |
+| ---------- | ------------------------- |
+| Position   | Center of screen          |
+| Width      | 720–800 px desktop        |
+| Height     | Maximum 85vh              |
+| Background | #0B1026                   |
+| Border     | Subtle blue-grey          |
+| Radius     | 20–24 px                  |
+| Character  | White astronaut           |
+| Accent     | #8B7CFF                   |
+| Overlay    | Dark translucent backdrop |
+
+### **Component hierarchy**
+
+```plaintext
+CosmoModal
+ ├── ModalOverlay
+ ├── ModalContainer
+ │    ├── CosmoHeader
+ │    │    ├── CosmoLogo
+ │    │    └── CloseButton
+ │    ├── CosmoCharacter
+ │    ├── WelcomeMessage
+ │    ├── SuggestedQuestions
+ │    └── ChatInput
+ └── KeyboardInteraction
+```
+
+### **States**
+
+- Closed.
+- Open.
+- Initial welcome.
+- Question selected.
+- Typing.
+- Loading.
+- Response.
+- Error.
+
+Initially sirf UI and local interactions. Real AI backend Phase 8 mein.
+
+## **4.2 User Menu**
+
+[UI Component Dropdown-menu by Rodrigo Villa on Dribbble](https://images.openai.com/static-rsc-4/REPx0DrcPBLgVcODgxEPJqHa8GVuQwQ2zpNO5la6IO_VMYNXNenPUfonn6a8PoofVeym12YRw1Rcfys50ZUN2MLADkpR1QsM9uyqseSMCdRN4odmQGnf0FXmIki-GECjpfqgyLpFk4HVocaNAAI0buHGzKRLo6TN7gwO8pcZe6U?purpose=inline)
+
+[dribbble.com](https://dribbble.com/shots/23786699-UI-Component-Dropdown-menu?utm_source=chatgpt.com)
+
+Dropdown specification:
+
+- Position: User icon ke directly below, right aligned.
+- Width: 250–280 px.
+- Background: #111A35.
+- Border: Subtle blue-grey.
+- Shadow: Soft dark shadow.
+
+Menu structure:
+
+```plaintext
+UserMenu
+ ├── Profile Header
+ ├── My Profile
+ ├── Saved Discoveries
+ ├── Learning Progress
+ ├── Divider
+ ├── Account Settings
+ ├── Divider
+ └── Sign In / Sign Up
+```
+
+Guest and logged-in users ke liye different states.
+
+## **4.3 Search Overlay**
+
+Tumhara existing Search Overlay continue hoga.
+
+Design requirements:
+
+- Center search modal.
+- Search input.
+- Search suggestions.
+- Recent searches (only if implemented).
+- Search results.
+- Category labels.
+- Keyboard shortcuts.
+- Escape close.
+
+Future mein search ko celestial objects, missions aur lessons se connect karenge.
+
+## **4.4 Footer and reusable elements**
+
+Common reusable components:
+
+- `SectionHeading`
+- `PrimaryButton`
+- `SecondaryButton`
+- `ObjectCard`
+- `MissionCard`
+- `LearningCard`
+- `StatCard`
+- `SearchInput`
+- `FilterChip`
+- `EmptyState`
+- `ErrorState`
+- `LoadingSkeleton`
+- `SourceCitation`
+- `ResponsiveContainer`
+
+# **PART 5 – Future modules: complete design direction**
+
+Ye MVP ke baad implement honge. Inhe abhi actual navigation mein fully functional show nahi karna.
+
+## **PAGE 12 – COSMO advanced experience**
+
+[Asistente robótico azul o robot de inteligencia artificial con pantalla gráfica | Foto Premium](https://images.openai.com/static-rsc-4/XnaHV-m4uYzR9iHjyONH7bAb-jRnBKp2NRyAGFDd1lBSs9PfeS4UM0wN8m4jPoGZr3MELG6fzrbUB3KSW3gO1nNLkBCmw5N3F1taMDhLMvoLJQfOBAs6hUgBAXO5cCExb_z8T0YQBjkMQtiLTnwl1xKpFQN3xRSwKpYefbM48gE?purpose=inline)
+
+[freepik.es](https://www.freepik.es/fotos-premium/asistente-robotico-azul-o-robot-inteligencia-artificial-pantalla-grafica_31877690.htm?utm_source=chatgpt.com)
+
+Future capabilities:
+
+- AI conversation history.
+- Astronomy knowledge retrieval.
+- Source-based answers.
+- Voice input.
+- Voice responses.
+- Character facial expressions.
+- Context-aware page assistance.
+- 3D animations synchronized with conversations.
+
+## **PAGE 13 – Data Lab**
+
+[Astronomy Data Visualization: Exploring the Universe Through Interactive Dashboards](https://images.openai.com/static-rsc-4/plCfuE7JcOMPoNrcL6XjIan3iS9TA5oC2MI6__Hlo8ziF51G3lQ4wMvo6oLdwNM1-5Su8znUVkSO4_HZv8X1QWpwR0GdVEMT1pcP7tHg1rdmR_ZqscieD3sE6WcUYTOoB3VkhhCaoPHC6HC0X71Dc3K1Oxwq_K4sytc8TWYoBFg?purpose=inline)
+
+[inetsoft.com](https://www.inetsoft.com/info/astronomy-data-visualization/?utm_source=chatgpt.com)
+
+Design:
+
+- Left sidebar: Data categories.
+- Center: Dataset and chart workspace.
+- Right panel: Dataset details and analysis controls.
+
+Features:
+
+- Upload supported datasets.
+- Select columns.
+- Filter data.
+- Generate charts.
+- Compare astronomical objects.
+- Statistical summaries.
+- Export results.
+
+Python, NumPy and Pandas will power the analysis workflows.
+
+## **PAGE 14 – Simulations**
+
+[AstroGrid - Explore the entire universe in your browser, in real 3D | Product Hunt Launch Dashboard](https://images.openai.com/static-rsc-4/hN2FANFW9S_xUi6QlX8YGv0V49xiD-PIj2Xa4B2WkgkTNBE4pAFT6ZkMZoxQvGikR2UMTdhsI9eSXay2fII2BmBd_dLNc3dYCThTKmy0qVcDDT924jmWiDN-LRlZMmQhma2FlTn9Vf3eBsBOItXEib4PiFF0piasYoIX9Mn3ylg?purpose=inline)
+
+[hunted.space](https://hunted.space/dashboard/astrogrid?utm_source=chatgpt.com)
+
+Simulation layout:
+
+- Main 3D viewport.
+- Left: Simulation selection.
+- Right: Parameters.
+- Bottom: Play, Pause, Reset and Timeline.
+
+Future experiments:
+
+- Planetary orbit.
+- Gravity.
+- Orbital speed.
+- Exoplanet transit.
+- Spacecraft trajectory.
+
+# **PART 6 – Technical development blueprint**
+
+Ab UI specification ke saath technical implementation ka bhi exact breakdown banate hain.
+
+Har page ke liye four layers honge.
+
+Layer 1
+
+**Presentation Layer**
+
+React components, CSS, layout, images, typography.
+
+Layer 2
+
+**Interaction Layer**
+
+React state, events, search, filtering, modals, controls.
+
+Layer 3
+
+**Data Layer**
+
+APIs, JSON data, scientific information, MongoDB.
+
+Layer 4
+
+**Advanced Intelligence Layer**
+
+Three.js, Python, Data Science, AI and RAG.
+
+Example: Solar System Page.
+
+| Layer        | Implementation                       |
+| ------------ | ------------------------------------ |
+| Presentation | Solar System layout                  |
+| Interaction  | Planet selection and camera controls |
+| Data         | Planet properties and source         |
+| Advanced     | Three.js rendering and animation     |
+
+Isse tumhe pata rahega ki kisi feature ko develop karne ke liye kaunsa part pehle banana hai.
+
+# **PART 7 – Feature-wise learning roadmap**
+
+Har page ko independent mini-projects mein divide karenge.
+
+| Feature        | Concepts to learn                        |
+| -------------- | ---------------------------------------- |
+| Navbar         | React components, state, CSS positioning |
+| Hero           | Flexbox, Grid, responsive images         |
+| Cards          | Props, reusable components, mapping      |
+| Search         | State, filtering, string methods         |
+| Filters        | Arrays, objects, derived state           |
+| Object Details | Dynamic routing, API data                |
+| 3D Scene       | Three.js fundamentals                    |
+| Camera         | Vectors, perspective, controls           |
+| Animations     | requestAnimationFrame, transformations   |
+| Authentication | HTTP, REST APIs, JWT                     |
+| Saved Items    | CRUD, MongoDB                            |
+| Data Lab       | Python, NumPy, Pandas                    |
+| COSMO          | LLM, embeddings, RAG                     |
+| Robot          | Blender, modeling, rigging, animation    |
+| Testing        | Unit, integration, E2E                   |
+| Deployment     | Git, Docker, CI/CD                       |
+
+## **PART 8 – Development task template**
+
+Ye hamara permanent task format hoga.
+
+Har task mein main ye details dunga:
+
+| No. | Required documentation      |
+| --- | --------------------------- |
+| 1   | Task name and objective     |
+| 2   | User problem                |
+| 3   | Exact page/section location |
+| 4   | Desktop wireframe           |
+| 5   | Mobile wireframe            |
+| 6   | Exact text/content          |
+| 7   | Image/asset direction       |
+| 8   | Colors and typography       |
+| 9   | Component breakdown         |
+| 10  | Interactions                |
+| 11  | States and edge cases       |
+| 12  | Learning prerequisites      |
+| 13  | Independent practice        |
+| 14  | Coding subtasks             |
+| 15  | Testing checklist           |
+| 16  | Completion criteria         |
+
+**No coding task will be considered ready until its design and functionality are understood.**
+
+# **PART 9 – Actual development order**
+
+Ab hum pages ko random order mein nahi banayenge. Dependencies ke according build karenge.
+
+| Order | Development milestone | Deliverable            |
+| ----- | --------------------- | ---------------------- |
+| 1     | Global Navigation     | Complete navbar        |
+| 2     | Home Page             | Complete landing page  |
+| 3     | Explore Page          | Object discovery       |
+| 4     | Object Details        | Scientific information |
+| 5     | Solar System          | Interactive 3D         |
+| 6     | Deep Space            | Galaxy exploration     |
+| 7     | Missions              | Mission information    |
+| 8     | Learn                 | Educational content    |
+| 9     | Authentication        | User accounts          |
+| 10    | Profile & Saved       | User dashboard         |
+| 11    | Backend Integration   | Persistent application |
+| 12    | Scientific Data       | Real data integration  |
+| 13    | COSMO AI              | AI assistant           |
+| 14    | Blender Character     | 3D astronaut           |
+| 15    | Advanced Simulations  | Scientific experiments |
+| 16    | Testing & Deployment  | Production product     |
+
+Note: Backend fundamentals aur scientific data preparation ko frontend development ke saath parallel seekh sakti ho. Actual integration dependency ke according hogi.
+
+# **PART 10 – How we will track your progress**
+
+Hum har page ke andar subtasks maintain karenge.
+
+Example:
+
+## **Home Page Development Tracker**
+
+Your local checklist
+
+# **0/15**
+
+Home Page requirements approved
+
+Desktop wireframe approved
+
+Mobile wireframe approved
+
+Hero visual and content approved
+
+Navbar integration
+
+Hero section implementation
+
+Explore Universe cards
+
+Solar System preview
+
+Deep Space preview
+
+Missions section
+
+Learn section
+
+COSMO section
+
+Final CTA and Footer
+
+Responsive implementation
+
+Accessibility and testing
+
+Reset checklist
+
+This is an illustrative tracker. Official project progress will be updated when you complete and approve the actual tasks.
+
+# **My recommendation: We should work in three documentation levels**
+
+1. **Level 1 – Master Blueprint:** All pages, sections, features, design direction and development order. This is what we've established above.
+2. **Level 2 – Page Design Document:** Every section's exact text, image direction, dimensions, layout, spacing, colors, responsive behavior and interactions.
+3. **Level 3 – Coding Task Document:** Component-by-component implementation, concepts to learn, practice exercises, coding steps and testing.
+
+Isse tum kabhi bhi coding karte waqt confused nahi hogi ki next kya banana hai.
+
+**One important distinction:** Jo images aur text maine specify kiye hain woh initial design direction aur proposed copy hain. Actual images select karte waqt scientific accuracy, image licensing, visual consistency aur performance verify karenge.
+
+## **What I suggest we do next**
+
+Hum abhi seedha Home Page code karna start nahi karenge.
+
+Pehle **Home Page Design Document – Version 1.0** complete karenge, jisme Hero Section se Footer tak har section ka desktop/mobile wireframe, exact copy, image placement, component hierarchy aur interaction specification hogi.
+
+Uske baad tum independently implementation karogi.
+
+Tumhara goal ek aisa Cosmos Explorer banana hai jiske har design decision aur code ke peeche tumhari khud ki understanding ho. That's the real engineering journey. 🌌
