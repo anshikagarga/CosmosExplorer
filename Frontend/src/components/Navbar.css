@@ -1,0 +1,578 @@
+
+/* =========================================
+   COSMOS EXPLORER - NAVBAR
+   Premium Cinematic Deep Space Theme
+========================================= */
+
+
+/* =========================================
+   1. NAVBAR BASE
+========================================= */
+
+.nav {
+    width: 100%;
+    padding: 16px clamp(16px, 3vw, 35px);
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    color: #F4F7FF;
+
+    background: rgba(5, 8, 22, 0.82);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border-bottom: 1px solid rgba(168, 180, 208, 0.15);
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Scrolled Navbar */
+
+.nav.scrolled {
+  background: rgba(5, 8, 22, 0.96);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  border-bottom: 1px solid rgba(139, 124, 255, 0.18);
+
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.25),
+    0 1px 12px rgba(139, 124, 255, 0.06);
+}
+
+
+/* =========================================
+   2. BRAND
+========================================= */
+
+.nav-brand a {
+    color: #F4F7FF;
+    text-decoration: none;
+
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+.nav-brand a:hover {
+    color: rgba(139, 124, 255, 0.5);
+
+    text-shadow:
+        0 0 15px rgba(139, 124, 255, 0.35);
+}
+
+
+/* =========================================
+   3. NAVIGATION LINKS
+========================================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    gap: clamp(12px, 2vw, 28px);
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #A8B4D0;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+
+/* Active Indicator */
+
+.nav-links a::after {
+    content: '';
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #8B7CFF;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 8px rgba(139, 124, 255, 0.5);
+
+    transition:
+        width 0.3s ease;
+}
+
+
+/* Hover Effect */
+
+.nav-links a:hover {
+    color: #F4F7FF;
+
+    text-shadow:
+        0 0 8px rgba(139, 124, 255, 0.5);
+}
+
+
+/* Active Route */
+
+.nav-links a.active {
+    color: #F4F7FF;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   4. NAVIGATION ACTIONS
+========================================= */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   5. SEARCH & PROFILE BUTTONS
+========================================= */
+
+.nav-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    color: #A8B4D0;
+
+    background: rgba(168, 180, 208, 0.05);
+
+    border: 1px solid rgba(168, 180, 208, 0.12);
+    border-radius: 12px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    cursor: pointer;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Hover */
+
+.nav-icon:hover {
+    color: #F4F7FF;
+
+    background: rgba(139, 124, 255, 0.14);
+
+    border-color: rgba(139, 124, 255, 0.4);
+
+    box-shadow:
+        0 0 12px rgba(139, 124, 255, 0.15),
+        0 0 25px rgba(139, 124, 255, 0.08);
+
+    transform: translateY(-2px);
+}
+
+
+/* Click */
+
+.nav-icon:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   6. COSMO AI GUIDE BUTTON
+========================================= */
+
+.ai-guide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    color: #F4F7FF;
+
+    background: linear-gradient(
+        135deg,
+        rgba(139, 124, 255, 0.22),
+        rgba(69, 200, 232, 0.12)
+    );
+
+    border: 1px solid rgba(139, 124, 255, 0.35);
+
+    border-radius: 12px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Guide Hover */
+
+.ai-guide:hover {
+    background: linear-gradient(
+        135deg,
+        rgba(139, 124, 255, 0.35),
+        rgba(69, 200, 232, 0.2)
+    );
+
+    border-color: rgba(139, 124, 255, 0.65);
+
+    box-shadow:
+        0 0 15px rgba(139, 124, 255, 0.2),
+        0 0 30px rgba(69, 200, 232, 0.08);
+
+    transform: translateY(-2px);
+}
+
+
+/* Guide Click */
+
+.ai-guide:active {
+    transform: scale(0.97);
+}
+
+
+/* Guide Icon Animation */
+
+.ai-guide svg {
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.ai-guide:hover svg {
+    transform: rotate(12deg) scale(1.1);
+
+    filter:
+        drop-shadow(
+            0 0 5px rgba(139, 124, 255, 0.8)
+        );
+}
+
+
+/* =========================================
+   7. MOBILE MENU BUTTON
+========================================= */
+
+.menu-toggle {
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 8px;
+
+    color: #F4F7FF;
+
+    background: rgba(168, 180, 208, 0.05);
+
+    border: 1px solid rgba(168, 180, 208, 0.15);
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: rgba(139, 124, 255, 0.12);
+
+    border-color: rgba(139, 124, 255, 0.3);
+}
+
+.menu-toggle:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   8. MOBILE RESPONSIVE NAVIGATION
+========================================= */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+
+        top: calc(100% + 10px);
+        left: 12px;
+
+        width: calc(100% - 24px);
+
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 6px;
+
+        padding: 12px;
+
+        background: rgba(11, 16, 38, 0.97);
+
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+
+        border: 1px solid rgba(139, 124, 255, 0.2);
+
+        border-radius: 16px;
+
+        box-shadow:
+            0 15px 40px rgba(0, 0, 0, 0.35);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        max-height: 0;
+        overflow: hidden;
+
+        transform: translateY(-10px);
+
+        transition:
+            opacity 0.3s ease,
+            transform 0.3s ease,
+            max-height 0.35s ease,
+            visibility 0s linear 0.35s;
+    }
+
+
+    /* Open Menu */
+
+    .nav-links.menu-open {
+        opacity: 1;
+
+        visibility: visible;
+        pointer-events: auto;
+
+        max-height: 400px;
+
+        transform: translateY(0);
+
+        transition:
+            opacity 0.3s ease,
+            transform 0.3s ease,
+            max-height 0.35s ease,
+            visibility 0s;
+    }
+
+
+    /* Mobile Links */
+
+    .nav-links a {
+        display: block;
+
+        padding: 13px 16px;
+
+        border-radius: 10px;
+
+        font-size: 15px;
+    }
+
+
+    /* Remove Desktop Underline */
+
+    .nav-links a::after {
+        display: none;
+    }
+
+
+    /* Mobile Active State */
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: #F4F7FF;
+
+        background: rgba(139, 124, 255, 0.14);
+    }
+}
+
+
+/* =========================================
+   9. SMALL MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .nav {
+        padding: 14px 16px;
+    }
+
+    .nav-brand a {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .nav-actions {
+        gap: 6px;
+    }
+
+    .ai-guide {
+        display: none;
+    }
+
+    .nav-icon,
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+}
+
+
+/* =========================================
+   10. TABLET & SMART DISPLAY
+========================================= */
+
+@media (min-width: 769px) {
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        position: static;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        width: auto;
+        max-height: none;
+
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        overflow: visible;
+
+        transform: none;
+
+        padding: 0;
+
+        background: transparent;
+
+        border: none;
+
+        box-shadow: none;
+    }
+
+    .nav-actions {
+        flex-shrink: 0;
+    }
+
+    .ai-guide {
+        display: flex;
+    }
+}
+
+
+/* =========================================
+   11. KEYBOARD ACCESSIBILITY
+========================================= */
+
+.nav a:focus-visible,
+.nav button:focus-visible {
+    outline: 2px solid #8B7CFF;
+
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   12. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        scroll-behavior: auto !important;
+    }
+}
+
+.nav-user-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+}

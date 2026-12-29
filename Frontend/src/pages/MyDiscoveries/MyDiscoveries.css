@@ -1,0 +1,316 @@
+/* Main Page */
+
+.discoveries-page {
+    min-height: 100vh;
+    padding: 45px 7%;
+    color: #fff;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #29105c 0%,
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 90% 60%,
+            #101c55 0%,
+            transparent 40%
+        ),
+        #030312;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+/* Star Background */
+
+.discoveries-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image: radial-gradient(2px 2px at 20% 30%, white 50%, transparent),
+                    radial-gradient(1px 1px at 70% 20%,white 50%, transparent ),
+                    radial-gradient(2px 2px at 85% 75%, #bba3ff 50%, transparent ),
+                    radial-gradient(1px 1px at 40% 80%, white 50%, transparent);
+    background-size: 250px 250px;
+    animation: starsMove 40s linear infinite;
+               
+}
+
+@keyframes starsMove {
+    from{
+        background-position: 0 0;
+    }
+    to{
+        background-position: 250px 250px;
+    }
+}
+
+.discoveries-page > *{
+    position: relative;
+    z-index: 1;
+}
+
+/* Hero section */
+
+.discoveries-hero{
+    text-align: center;
+    padding: 35px 0 50px;
+    position: relative;
+}
+
+.hero-icon{
+    font-size: 35px;
+    display: inline-block;
+    animation: floatPlanet 3s ease-in-out infinite;
+}
+
+.discoveries-hero h1{
+    font-size: clamp(40px, 6vw, 68px);
+    font-weight: 800;
+    margin: 12px 0;
+    letter-spacing: -2px;
+}
+
+.discoveries-hero h1 span{
+    background: linear-gradient(90deg, #a78bfa, #e879f9, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.discoveries-hero p{
+    font-size: 18px;
+    color: #c4c4e7;
+}
+
+@keyframes floatPlanet {
+    0% ,100%{
+        transform: translateY(0);
+
+    }
+    50%{
+        transform: translateY(-12px);
+    }
+}
+
+/* Category Filters */
+
+.discovery-filters{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.discovery-filters button{
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: 1px solid #514080;
+    background: rgba(22, 17, 55, 0.75);
+    color: #d5ccff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.discovery-filters button:hover,
+.discovery-filters button.active{
+
+    background: linear-gradient(120deg, #7136df, #a855f7);
+    color: white;
+    border-color: #b18aff;
+    box-shadow: 0 0 20px #8b5cf688;
+    transform: translateY(-2px);
+}
+
+/* Discovery Grid */
+
+.discoveries-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 25px;
+}
+
+/* Cards */
+.discovery-card{
+    background: rgba(9,8,29, 0.85);
+    border: 1px solid #49347e;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.35s ease;
+    backdrop-filter: blur(12px);
+}
+
+.discovery-card:hover{
+    transform: translateY(-10px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 35px #7c3aed40;
+}
+
+/* Card Images */
+.discovery-image{
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.discovery-image::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(5,3,20,0.8));
+}
+
+.category-tag{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: rgba(94, 35,177, 0.8);
+    border: 1px solid #b794ff;
+    font-size: 13px;
+}
+
+.save-btn{
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    z-index: 2;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid #ffffff60;
+    color: white;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.save-btn:hover{
+    color: #e879f9;
+    border-color: #e879f9;
+}
+
+/* Card Content */
+.discovery-content{
+    padding: 20px;
+}
+
+.discovery-content h2{
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.discovery-content p{
+    color: #b8b5d0;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.discovery-meta{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ffffff20;
+    color: #aaa3d0;
+    font-size: 13px;
+}
+
+/* Explore Banner */
+
+.explore-banner{
+    margin-top: 45px;
+    min-height: 180px;
+    padding: 25px;
+    border-radius: 22px;
+    border: 1px solid #7045b5;
+    background: radial-gradient(circle at 80% 50%, #51258a66, transparent 40%), linear-gradient(110deg,#171044, #09091f );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    text-align: center;
+    box-shadow: 0 0 30px #6129aa20;
+}
+
+.astronaut{
+    font-size: 75px;
+    animation: floatPlanet 4s ease-in-out infinite;
+}
+
+.banner-content h2{
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.banner-content p{
+    color: #c4c0df;
+    margin-bottom: 18px;
+}
+
+.banner-content button{
+    background: linear-gradient(120deg, #7136df, #a855f7);
+    border: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.banner-content button:hover{
+    transform: scale(1.06);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px){
+    .discoveries-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px){
+    .discoveries-page{
+        padding: 30px 5%;
+
+    }
+
+    .discoveries-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .discoveries-hero h1{
+        font-size: 39px;
+    }
+
+    .explore-banner{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .discovery-filters{
+        gap: 8px;
+    }
+    .discovery-filters button{
+        padding: 10px 17px;
+        font-size: 13px;
+    }
+}
+
