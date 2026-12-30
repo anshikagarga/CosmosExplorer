@@ -14,9 +14,26 @@
 
     /* Original galaxy image retained with enhanced effects */
     background:
-        radial-gradient(ellipse at 15% 20%, rgba(113, 52, 194, 0.25), transparent 35%),
-        radial-gradient(ellipse at 85% 55%, rgba(39, 88, 180, 0.17), transparent 38%),
-        linear-gradient(180deg, rgba(5, 5, 22, 0.28), rgba(5, 5, 20, 0.78)),
+        radial-gradient(
+            ellipse at 15% 25%,
+            rgba(145, 76, 255, 0.30),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 65%,
+            rgba(52, 125, 255, 0.25),
+            transparent 42%
+        ),
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(190, 120, 255, 0.10),
+            transparent 60%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(10, 8, 35, 0.12),
+            rgba(8, 8, 35, 0.45)
+        ),
         url('/assets/SpiralGalaxy.webp');
 
     background-size: cover;
@@ -37,28 +54,61 @@
     z-index: -1;
     pointer-events: none;
 
-    background:
-        radial-gradient(2px 2px at 12% 18%, #ffffffaa 50%, transparent 100%),
-        radial-gradient(1.5px 1.5px at 75% 12%, #ffffffaa 50%, transparent 100%),
-        radial-gradient(2px 2px at 88% 42%, #d8c4ffcc 50%, transparent 100%),
-        radial-gradient(1px 1px at 32% 65%, #ffffffaa 50%, transparent 100%),
-        radial-gradient(2px 2px at 62% 83%, #ffffff99 50%, transparent 100%);
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #fff 50%, transparent 100%),
+        radial-gradient(2px 2px at 30% 75%, #d8c4ff 50%, transparent 100%),
+        radial-gradient(1px 1px at 55% 35%, #fff 50%, transparent 100%),
+        radial-gradient(2px 2px at 80% 15%, #c8b5ff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 90% 65%, #fff 50%, transparent 100%),
+        radial-gradient(2px 2px at 65% 90%, #b8d8ff 50%, transparent 100%);
 
+    background-size: 100% 100%;
     opacity: 0.8;
+    animation: starShine 5s ease-in-out infinite alternate;
+}
+
+@keyframes starShine {
+    from {
+        opacity: 0.45;
+    }
+
+    to {
+        opacity: 0.95;
+    }
 }
 
 .learning-page::after {
     content: "";
     position: absolute;
-    width: 550px;
-    height: 550px;
-    top: 180px;
-    right: -280px;
+    width: 650px;
+    height: 650px;
+    top: 15%;
+    right: -250px;
     z-index: -1;
     pointer-events: none;
     border-radius: 50%;
-    background: rgba(119, 62, 220, 0.16);
-    filter: blur(100px);
+
+    background: radial-gradient(
+        circle,
+        rgba(147, 78, 255, 0.25),
+        rgba(75, 100, 255, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(85px);
+    animation: nebulaGlow 9s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaGlow {
+    from {
+        transform: scale(0.9) translateY(0);
+        opacity: 0.6;
+    }
+
+    to {
+        transform: scale(1.2) translateY(35px);
+        opacity: 1;
+    }
 }
 
 .learning-page section {

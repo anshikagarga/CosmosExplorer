@@ -148,7 +148,11 @@ const UserMenu = ({ isOpen, onClose, anchorRef }) => {
                     <span>Learning Progress</span>
                 </button>
 
-                <button type="button">
+                <button type="button"
+                onClick={() => {
+                    navigate("/settings");
+                    onClose();
+                }}>
                     <Settings size={20} />
                     <span>Settings</span>
                 </button>

@@ -8,6 +8,7 @@ import { Routes, Route } from "react-router-dom";
 import MyProfile from "./pages/MyProfile/MyProfile";
 import MyDiscoveries from "./pages/MyDiscoveries/MyDiscoveries";
 import LearningProgress from "./pages/LearningProgress/LearningProgress";
+import Settings from "./pages/Setting/Settings";
 
 const App = () => {
   return (
@@ -34,6 +35,8 @@ const App = () => {
         <Route path="/learning-progress"
           element={<LearningProgress />}
         />
+
+        <Route path="/settings" element={<Settings/>}/>
       </Routes>
     </>
   );
